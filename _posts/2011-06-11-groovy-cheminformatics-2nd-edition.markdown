@@ -2,6 +2,7 @@
 layout: post
 title:  "Groovy Cheminformatics 2nd edition"
 date:   2011-06-11
+modified_date: 2012-01-15
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/groovy-cheminformatics-2nd-edition.html
 doi: 10.59350/kkbcb-0kp17
 image: /blog/assets/images/coverPrevCDKBook1.png
@@ -25,4 +26,6 @@ New content includes:
 * Appendix A: Atom Type Lists
 * Appendix B: CDK Authors
 
-The full Table of Contents is available as 'preview' on [this Lulu page](http://www.lulu.com/product/paperback/groovy-cheminformatics-with-the-chemistry-development-kit/15996659).
+The full Table of Contents is available as 'preview' on [this Lulu page](https://www.lulu.com/product/paperback/groovy-cheminformatics-with-the-chemistry-development-kit/15996659).
+
+**Update**: the [fourth edition](https://chem-bla-ics.blogspot.com/2012/01/groovy-cheminformatics-4th-edition.html) is out.
