@@ -1,0 +1,28 @@
+---
+layout: post
+title:  "Groovy Cheminformatics 2nd edition"
+date:   2011-06-11
+blogger-link: https://chem-bla-ics.blogspot.com/2011/06/groovy-cheminformatics-2nd-edition.html
+doi: 10.59350/kkbcb-0kp17
+image: /blog/assets/images/coverPrevCDKBook1.png
+tags: cdk cdkbook cheminf chemistry groovy java publishing
+---
+
+OK, I wrapped up the content, [mostly finalized last week](http://chem-bla-ics.blogspot.com/2011/06/groovy-cheminformatics-2nd-edition-soon.html),
+after making a few small changes, created a new cover (rather than using a [Lulu](http://lulu.com/)
+template), and [uploaded things to Lulu](http://www.lulu.com/product/paperback/groovy-cheminformatics-with-the-chemistry-development-kit/15996659):
+
+![](/blog/assets/images/coverPrevCDKBook1.png)
+
+New content includes:
+
+* Section 2.3.3: Molecular Formula
+* Section 2.6: IRings
+* Section 7.3: Graph matrices
+* Chapter 10: Molecular properties (mass, TPSA, XLogP)
+* Chapter 11: InChI
+* Section 15.2: CDK 1.0 to 1.2
+* Appendix A: Atom Type Lists
+* Appendix B: CDK Authors
+
+The full Table of Contents is available as 'preview' on [this Lulu page](http://www.lulu.com/product/paperback/groovy-cheminformatics-with-the-chemistry-development-kit/15996659).
