@@ -17,27 +17,27 @@ This release has the following changes, mostly contained bug fixes in the 1.2
 series:
 
 * Fixed dependency on specific molecule impl, so now we use IAtomContainer rather
-  than Molecule [fbdb989](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=fbdb989)
+  than Molecule [fbdb989](https://github.com/cdk/cdk/commit/fbdb989)
 * Added a convenience test to see if a parameter has been registered to the
-  model [ad04b69](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=ad04b69)
-* Updated JavaDoc checking to OpenJavaDocCheck 0.8 [7bfb28b](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=7bfb28b)
-* Copy data files into the right folder of the puredist [ae69740](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=ae69740)
-* Added a test to demonstrate the ClassPathException in bug #3305581 [d8c4ca6](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=d8c4ca6)
+  model [ad04b69](https://github.com/cdk/cdk/commit/ad04b69)
+* Updated JavaDoc checking to OpenJavaDocCheck 0.8 [7bfb28b](https://github.com/cdk/cdk/commit/7bfb28b)
+* Copy data files into the right folder of the puredist [ae69740](https://github.com/cdk/cdk/commit/ae69740)
+* Added a test to demonstrate the ClassPathException in bug #3305581 [d8c4ca6](https://github.com/cdk/cdk/commit/d8c4ca6)
 * Test if the descriptor results are the same for two implementations (unfortunately,
   the nonotify IMolecule extends the data IMolecule, so it does not catch bug #3305581)
-  [0f3f147](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=0f3f147)
+  [0f3f147](https://github.com/cdk/cdk/commit/0f3f147)
 * Factored out a method to test whether to descriptor calculations give the
-  same results [861c304](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=861c304)
+  same results [861c304](https://github.com/cdk/cdk/commit/861c304)
 * Parameterized method to create water to allow alternative implementations
-  [4d7c6b5](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=4d7c6b5)
+  [4d7c6b5](https://github.com/cdk/cdk/commit/4d7c6b5)
 * Updated code to avoid dependency on specific implementation of molecule object.
-  Now use IAtomContainer [7cc943a](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=7cc943a)
-* Added detection of a Te atom type, found in ChEMBL [d114114](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=d114114)
-* Added unit tests^Cor Te.3 atom type detection [aa79a3f](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=aa79a3f)
-* Added note about required atom type perception [54d5ff9](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=54d5ff9)
+  Now use IAtomContainer [7cc943a](https://github.com/cdk/cdk/commit/7cc943a)
+* Added detection of a Te atom type, found in ChEMBL [d114114](https://github.com/cdk/cdk/commit/d114114)
+* Added unit tests^Cor Te.3 atom type detection [aa79a3f](https://github.com/cdk/cdk/commit/aa79a3f)
+* Added note about required atom type perception [54d5ff9](https://github.com/cdk/cdk/commit/54d5ff9)
 * Added unit tests to calculate tautomers from a handcrafted IAtomContainer
-  [310cd0c](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=310cd0c)
-* Fixed OJDCheck validation [67d76d0](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=67d76d0)
+  [310cd0c](https://github.com/cdk/cdk/commit/310cd0c)
+* Fixed OJDCheck validation [67d76d0](https://github.com/cdk/cdk/commit/67d76d0)
 
 **The Authors**
 

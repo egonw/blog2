@@ -12,16 +12,16 @@ expect from a bug fix only series, and has instead a few atom type perception
 patches, and a patch by Onkar simplifying building of [Debian package](http://packages.debian.org/search?keywords=libcdk-java):
 
 * Added Onkar Shinde, a Debian developer who recently patched the build system
-  [95ad780](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=95ad780)
-* Fixed detection of P.ate atom types with one implicit hydrogen [d619db2](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=d619db2)
-* Added unit tests for bug #3141611 [ea248f3](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=ea248f3)
-* Fixed detection of PH3 with implicit hydrogens [989b151](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=989b151)
+  [95ad780](https://github.com/cdk/cdk/commit/95ad780)
+* Fixed detection of P.ate atom types with one implicit hydrogen [d619db2](https://github.com/cdk/cdk/commit/d619db2)
+* Added unit tests for bug #3141611 [ea248f3](https://github.com/cdk/cdk/commit/ea248f3)
+* Fixed detection of PH3 with implicit hydrogens [989b151](https://github.com/cdk/cdk/commit/989b151)
 * Added a unit test for a failing sulphur AT detection + fix: 3 coordinate sulphur
-  without double bonds has one implicit hydrogen and is S.anyl [32f9aaa](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=32f9aaa)
+  without double bonds has one implicit hydrogen and is S.anyl [32f9aaa](https://github.com/cdk/cdk/commit/32f9aaa)
 * Use wildcards (\*) in jar file references. This fixes the problem while packaging
   the library for Debian as jar versions in Debian may not match with upstream.
-  [82d76f2](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=82d76f2)
-* Use IAtomContainer instead of AtomContainer in AtomContainerSet [4e2e66c](http://cdk.git.sourceforge.net/git/gitweb.cgi?p=cdk/cdk;a=commit;h=4e2e66c)
+  [82d76f2](https://github.com/cdk/cdk/commit/82d76f2)
+* Use IAtomContainer instead of AtomContainer in AtomContainerSet [4e2e66c](https://github.com/cdk/cdk/commit/4e2e66c)
 
 (Made with *git log --oneline cdk-1.2.8..cdk-1.2.9 \| sed 's/\\([a-f0-9]\*\\)\\s\\(.\*\\).\*/&lt;li>\\2
 &lt;a href="http:\\/\\/cdk.git.sourceforge.net\\/git\\/gitweb.cgi?p=cdk\\/cdk;a=commit;h=\\1">\\1&lt;\\/a>&lt;\\/li>/'*.)
