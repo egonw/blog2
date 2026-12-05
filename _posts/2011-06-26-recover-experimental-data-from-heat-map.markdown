@@ -2,16 +2,18 @@
 layout: post
 title:  "Recover experimental data from a heat map?"
 date:   2011-06-26 00:10
+modified_date: 2026-12-05
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/recover-experimental-data-from-heat-map.html
 doi: 10.59350/kj8rv-73n84
 tags: opendata textmining
+image: /blog/assets/images/NoData.png
 ---
-
-![Nodata](http://posterous.com/getfile/files.posterous.com/egonw/jORsJ7wPZZluxfBmZsXr7BteQqsh8N8AjUhDz0BHMPMOPoIV1BaNmo4qeqtm/NoData.png)
 
 Is there a R package (or something similar) available to recover experimental
 data from a heat map like the one shown here? Like [the digitize package](http://journal.r-project.org/archive/2011-1/RJournal_2011-1_Poisot.pdf)
 does for scatter plots...
+
+![](/blog/assets/images/NoData.png)
 
 I asked [this question on BioStar](http://biostar.stackexchange.com/questions/9635/recover-experimental-data-from-a-heat-map)
 too and people were kind enough to point out that ideally, I could just email
