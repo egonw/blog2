@@ -6,7 +6,7 @@ modified_date: 2026-12-05
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/from-archives-chemical-web-and-cdk-in.html
 doi: 10.59350/hfyw6-kp871
 tags: cdk justdoi:10.5281/zenodo.2647681 justdoi:10.5281/zenodo.2630125
-image: /blog/assets/images/slidedesk_boppard20024.png
+image: /assets/images/slidedesk_boppard20024.png
 ---
 
 I am working my way through an enormous pile of CDs, DVDs, both a mix of RO
@@ -19,11 +19,11 @@ stuff there I developed even before 2004, which is still not common ground today
 
 **CIC Boppard 2004**
 
-[![](/blog/assets/images/slidedesk_boppard20024.png)](https://doi.org/10.5281/zenodo.2647681)
+[![](/assets/images/slidedesk_boppard20024.png)](https://doi.org/10.5281/zenodo.2647681)
 
 **Exemplarchem London 2004-10-29**
 
-[![](/blog/assets/images/slidedeck_exemplarchem_2004.png)](https://doi.org/10.5281/zenodo.2630125)
+[![](/assets/images/slidedeck_exemplarchem_2004.png)](https://doi.org/10.5281/zenodo.2630125)
 
 Also note the mention of DADML, something I did for the Woordenboek Organische
 Chemie, to standardize the access of remote database... well, let's hope I can

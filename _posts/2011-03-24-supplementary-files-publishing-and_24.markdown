@@ -4,7 +4,7 @@ title:  "Supplementary files, publishing, and standards #2"
 date:   2011-03-24
 blogger-link: https://chem-bla-ics.blogspot.com/2011/03/supplementary-files-publishing-and_24.html
 doi: 10.59350/r7mp7-c8y19
-image: /blog/assets/images/excel.png
+image: /assets/images/excel.png
 tags: excel publishing
 ---
 
@@ -41,4 +41,4 @@ Now, just to end a bit more positively, here's a [group of bright, visionary
 people](http://usefulchem.blogspot.com/2011/03/open-modeling-of-melting-point-data.html)
 using the standards at the right levels in [this spreadsheet](https://spreadsheets.google.com/ccc?key=0Ak1R8T6wt4YQdDdNd0wzRVBQdWRMSWpxZjd3X2QtVUE&hl=en#gid=0):
 
-![](/blog/assets/images/excel.png)
+![](/assets/images/excel.png)

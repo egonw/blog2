@@ -4,7 +4,7 @@ title:  "Pharmaceutical Bioinformatics"
 date:   2011-03-11
 blogger-link: https://chem-bla-ics.blogspot.com/2011/03/pharmaceutical-bioinformatics.html
 doi: 10.59350/bvn8q-k5w26
-image: /blog/assets/images/pharmbioBook.png
+image: /assets/images/pharmbioBook.png
 tags: bioclipse cdk cheminf chemometrics publishing
 ---
 
@@ -15,7 +15,7 @@ We worked hard on a course book, which after a year got printed. It ended up
 with 400 pages, 15 chapters, and 3 appendices. It also includes examples on
 how to do discussed topics in [Bioclipse](http://www.bioclipse.net/):
 
-![](/blog/assets/images/pharmbioBook.png)
+![](/assets/images/pharmbioBook.png)
 
 The chapters are:
 

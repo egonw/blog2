@@ -6,7 +6,7 @@ blogger-link: https://chem-bla-ics.blogspot.com/2011/03/toxbank-data-warehouse-f
 doi: 10.59350/9zxcp-3yk93
 tags: metabolomics metware nature nmr opendata publishing justdoi:10.1038/nature03356
   justdoi:10.1021/jf902670b justdoi:10.1021/jf021166h
-image: /blog/assets/images/ToxBankComponents.png
+image: /assets/images/ToxBankComponents.png
 ---
 
 Last week I was in sunny [Cascais](http://en.wikipedia.org/wiki/Cascais), and
@@ -14,7 +14,7 @@ in three days experienced -23<sup>o</sup>C and +18<sup>o</sup>C. The reason
 I was there was the kick-off meeting of the EU FP7 cluster SEURAT, which includes
 'our' [ToxBank](http://toxbank.net/) project.
 
-![](/blog/assets/images/ToxBankComponents.png)
+![](/assets/images/ToxBankComponents.png)
 
 Data types we will host include many different types, including my favorite
 metabolomics. Don't ask me what this will practically mean, but some keywords

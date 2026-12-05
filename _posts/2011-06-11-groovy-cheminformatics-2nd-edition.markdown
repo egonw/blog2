@@ -5,7 +5,7 @@ date:   2011-06-11
 modified_date: 2012-01-15
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/groovy-cheminformatics-2nd-edition.html
 doi: 10.59350/kkbcb-0kp17
-image: /blog/assets/images/coverPrevCDKBook1.png
+image: /assets/images/coverPrevCDKBook1.png
 tags: cdk cdkbook cheminf chemistry groovy java publishing
 ---
 
@@ -13,7 +13,7 @@ OK, I wrapped up the content, [mostly finalized last week](http://chem-bla-ics.b
 after making a few small changes, created a new cover (rather than using a [Lulu](http://lulu.com/)
 template), and [uploaded things to Lulu](http://www.lulu.com/product/paperback/groovy-cheminformatics-with-the-chemistry-development-kit/15996659):
 
-![](/blog/assets/images/coverPrevCDKBook1.png)
+![](/assets/images/coverPrevCDKBook1.png)
 
 New content includes:
 

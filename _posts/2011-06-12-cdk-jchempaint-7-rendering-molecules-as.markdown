@@ -5,7 +5,7 @@ date:   2011-06-12
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/cdk-jchempaint-7-rendering-molecules-as.html
 doi: 10.59350/qs03g-8f627
 tags: cdk groovy jchempaint
-image: /blog/assets/images/triazole.svg
+image: /assets/images/triazole.svg
 ---
 
 A very long time ago, [Scalable Vector Graphics](http://sv.wikipedia.org/wiki/Scalable_Vector_Graphics)
@@ -47,7 +47,7 @@ file.close()
 
 The result looks like:
 
-<embed width="100" height="100" src="/blog/assets/images/triazole.svg">
+<embed width="100" height="100" src="/assets/images/triazole.svg">
 
 I did have to tweak the SVG generated with [CDK-JChemPaint 20](https://sourceforge.net/projects/cdk/files/CDK-JChemPaint/20/),
 so that the HTML ensures the initial scaling, by removing the width and height

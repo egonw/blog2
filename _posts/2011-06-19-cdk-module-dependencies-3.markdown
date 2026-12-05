@@ -4,7 +4,7 @@ title:  "CDK Module dependencies #3"
 date:   2011-06-19
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/cdk-module-dependencies-3.html
 doi: 10.59350/d5yyp-wqq61
-image: /blog/assets/images/cdk.dot.png
+image: /assets/images/cdk.dot.png
 tags: cdk
 ---
 
@@ -36,7 +36,7 @@ $ dot -Tpng -O cdk.dot
 
 The current master gives this diagram:
 
-![](/blog/assets/images/cdk.dot.png)
+![](/assets/images/cdk.dot.png)
 
 (The sinchi module no longer exists, but clearly is still picked up from somewhere :)
 

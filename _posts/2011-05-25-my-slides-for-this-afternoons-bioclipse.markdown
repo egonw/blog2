@@ -6,7 +6,7 @@ modified_date: 2026-11-25
 blogger-link: https://chem-bla-ics.blogspot.com/2011/05/my-slides-for-this-afternoons-bioclipse.html
 doi: 10.59350/2e03d-vf693
 tags: bioclipse opentox rdf justdoi:10.5281/zenodo.3593760
-image: /blog/assets/images/bioclipseOpenTox201105.png
+image: /assets/images/bioclipseOpenTox201105.png
 ---
 
 If you're quick, you might still be able to [sign up](http://www.surveymonkey.com/s/opentoxonline)
@@ -15,7 +15,7 @@ Because of unfortunate and unforeseen circumstances, I will **not** be able
 to talk about Bioclipse-OpenTox scripting myself, and have asked Ola to cover
 that, on top of his own (cool) part.
 
-![](/blog/assets/images/bioclipseOpenTox201105.png)
+![](/assets/images/bioclipseOpenTox201105.png)
 
 The demo software can be downloaded [here](http://wiki.bioclipse.net/index.php?title=OpenTox_Online_Seminar),
 and the demo scripts as *bioclipse-opentox-demo-20110515.zip* by clicking the
