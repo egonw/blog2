@@ -1,0 +1,32 @@
+---
+layout: post
+title:  "CDK 1.3.12: the changes"
+date:   2011-06-19 00:10
+blogger-link: https://chem-bla-ics.blogspot.com/2011/06/cdk-1312-changes.html
+doi: 10.59350/0hze3-pjv25
+tags: cdk cheminf java
+---
+
+I have uploaded [CDK](http://cdk.sf.net/) [1.3.12 to SourceForge](http://sourceforge.net/projects/cdk/files/cdk%20%28development%29/1.3.12/).
+This is an important milestone release, as it contains the last bit of CDK-JChemPaint
+code to render molecules. [Now for real](http://chem-bla-ics.blogspot.com/2011/06/httpchem-bla-icsblogspotcom201106cdk.html) :)
+It also contains the [new volume descriptor](http://chem-bla-ics.blogspot.com/2011/06/fast-calculation-of-van-der-waals.html).
+
+The milestone bit is in the fact that with the addition of this extra bit of
+CDK-JChemPaint, the CDK 1.4.x series is now feature complete, moving it into
+freeze mode. This means for the development the following two things (in short): 1.
+no API changes are allowed, and 2. new functionality requires double reviewing.
+
+This freeze means practically that the next weeks, we'll mostly see small clean
+up work, partly in the build system, partly in JavaDoc fixes, etc, and hopefully
+a few bug fixes for the [open list of bug reports](http://sourceforge.net/tracker/?limit=25&func=&group_id=20024&atid=120024&assignee=&status=&category=&artgroup=&keyword=&submitter=&artifact_id=&assignee=&status=1&category=&artgroup=&submitter=&keyword=&artifact_id=&submit=Filter).
+It also means that continued development of the CDK 1.2.x series has come to
+a stop, and that we will likely see a CDK 1.5.0 release soon too, initiating
+the next development cycle.
+
+What CDK 1.6 will bring? Hopefully, the CDK-JChemPaint editing functionality,
+perhaps alternative aromaticity models (see the [cdk-devel mailing list](http://sourceforge.net/mailarchive/forum.php?thread_name=BANLkTimJtNU9%3DEs45uJ2R2w2%3D5-GD_URBA%40mail.gmail.com&forum_name=cdk-devel)),
+and hopefully more code from CDK-based products like [AMBIT](http://ambit.sourceforge.net/),
+[PaDEL](http://padel.nus.edu.sg/software/padeldescriptor/), [ScaffoldHunter](http://scaffoldhunter.sourceforge.net/about.html),
+and [Craft](http://www.molecular-networks.com/products/craft). The challenge
+here is to find and then port patches back into the CDK back into the main library.
