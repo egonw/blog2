@@ -7,6 +7,7 @@ doi: 10.59350/9zxcp-3yk93
 tags: metabolomics metware nature nmr opendata publishing justdoi:10.1038/nature03356
   justdoi:10.1021/jf902670b justdoi:10.1021/jf021166h
 image: /assets/images/ToxBankComponents.png
+modified_date: 2026-12-05
 ---
 
 Last week I was in sunny [Cascais](http://en.wikipedia.org/wiki/Cascais), and
@@ -52,7 +53,7 @@ find experimental data anymore. The authors write in the [retraction](http://pub
 > We have been unable to find experimental data that document the actual isolation of butanoic acid,
 > trans-cinnamic acid, ...
 
-Now, readers of my blog I care about raw data (see [McPrinciple #1](http://chem-bla-ics.blogspot.com/2010/08/molecular-chemometrics-principles-1.html)).
+Now, readers of my blog I care about raw data (see [McPrinciple #1 <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/08/09/molecular-chemometrics-principles-1.html)).
 For example, it was a key feature of our [MetWare](http://chem-bla-ics.blogspot.com/search?q=MetWare)
 project. It is not entirely clear to me that they could no longer find the raw
 data, or whether they were no longer able to correlate their extracted characteristics

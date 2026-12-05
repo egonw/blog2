@@ -6,6 +6,7 @@ blogger-link: https://chem-bla-ics.blogspot.com/2011/06/cdk-module-dependencies-
 doi: 10.59350/d5yyp-wqq61
 image: /assets/images/cdk.dot.png
 tags: cdk
+modified_date: 2026-12-05
 ---
 
 [Jonathan](https://twitter.com/#!/jonalv) is here with me to work on his fingerprint
@@ -14,8 +15,8 @@ dependencies, within the CDK, as well as from the CDK on top of third-party
 libraries. I wrote up previously this about it:
 
 * [Parallel building the CDK](http://chem-bla-ics.blogspot.com/2008/11/parallel-building-cdk.html)
-* [Maintaining the JChemPaint-Primary patch](http://chem-bla-ics.blogspot.com/2009/07/maintaining-jchempaint-primary-patch.html)
-* [CDK Module dependencies #2](http://chem-bla-ics.blogspot.com/2008/03/cdk-module-dependencies-2.html)
+* [Maintaining the JChemPaint-Primary patch <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2009/07/31/maintaining-jchempaint-primary-patch.html)
+* [CDK Module dependencies #2 <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2008/03/23/cdk-module-dependencies-2.html)
 * [UML diagram of CDK module dependencies](http://chem-bla-ics.blogspot.com/2005/12/uml-diagram-of-cdk-module-dependencies.html)
 
 Using this modularization we can control the cleanness of our code, and keep
@@ -24,7 +25,7 @@ is already 16 MB large. With this modularization we can limit the number of
 dependencies, and allowing people to pick what parts they need. The modular
 building ensures no unwanted dependencies sneak in.
 
-The [last overview of CDK module dependencies](http://chem-bla-ics.blogspot.com/2008/03/cdk-module-dependencies-2.html)
+The [last overview of CDK module dependencies <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2008/03/23/cdk-module-dependencies-2.html)
 is a bit outdated. It is easy to recreate from the source code repository, using
 BeanShell and Graphviz with something like:
 

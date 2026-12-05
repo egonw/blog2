@@ -5,6 +5,7 @@ date:   2011-06-27
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/git-reflog-so-what-did-just-happen.html
 doi: 10.59350/xfsbb-qnr25
 tags: cdk git
+modified_date: 2026-12-05
 ---
 
 Chris Aniszczyk [made me aware](http://aniszczyk.org/2011/06/26/git-reflog-and-eclipse/)
@@ -40,7 +41,7 @@ is up to date (45b67e5, and 534dc09 I guess). Then I signed off the part of
 the patch that I can review (280381d, and bce19a0?), and finally I updated from
 the upstream repository once more (280381d) and then applied a patch to add
 Dmitry in the Copyright header as co-author of this class (98e4cae, see also
-[Making patches; Attribution; Copyright and License.](http://chem-bla-ics.blogspot.com/2009/06/making-patches-attribution-copyright.html)).
+[Making patches; Attribution; Copyright and License. <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2009/06/30/making-patches-attribution-copyright.html)).
 
 Now, apparently, you can edit this log too... but I am not sure why you would
 go about doing that, nor what effect that will have on the commit history...

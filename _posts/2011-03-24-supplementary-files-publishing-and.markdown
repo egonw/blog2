@@ -5,6 +5,7 @@ date:   2011-03-24
 blogger-link: https://chem-bla-ics.blogspot.com/2011/03/supplementary-files-publishing-and.html
 doi: 10.59350/m4cnq-1v872
 tags: publishing opendata
+modified_date: 2026-12-05
 ---
 
 The publishing world is slowly changes. Things a small community has been screaming
@@ -15,10 +16,10 @@ publishing are inadequate. PDF has not helped (fortunately [there](http://www.do
 Even new journals do not do everything right from the start, but at least there
 is the effort, such as I discussed in these posts:
 
-* [Journal of Cheminformatics: I hope the Instructions to the Authors improve](http://chem-bla-ics.blogspot.com/2009/03/journal-of-cheminformatics-i-hope.html),
+* [Journal of Cheminformatics: I hope the Instructions to the Authors improve <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2009/03/22/journal-of-cheminformatics-i-hope.html),
 * [BioMed Central is going to support Open Data](http://chem-bla-ics.blogspot.com/2010/09/biomed-central-is-going-to-support-open.html),
   and
-* [Nature Chemistry improves publishing chemistry: a detailed analysis](http://chem-bla-ics.blogspot.com/2009/03/nature-chemistry-improves-publishing.html).
+* [Nature Chemistry improves publishing chemistry: a detailed analysis <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2009/03/19/nature-chemistry-improves-publishing.html).
 
 This week BioMed Central's [Iain asked the community how to put their Open Data
 initiative into practice](http://blogs.openaccesscentral.com/blogs/bmcblog/entry/dear_scientist_help_us_to).

@@ -6,6 +6,7 @@ blogger-link: https://chem-bla-ics.blogspot.com/2011/06/cdk-jchempaint-7-renderi
 doi: 10.59350/qs03g-8f627
 tags: cdk groovy jchempaint
 image: /assets/images/triazole.svg
+modified_date: 2026-12-05
 ---
 
 A very long time ago, [Scalable Vector Graphics](http://sv.wikipedia.org/wiki/Scalable_Vector_Graphics)
@@ -23,7 +24,7 @@ applet), and one for SWT (used by [Bioclipse](http://www.bioclipse.net/)). And
 there is one that generates SVG too, written by [Gileain](http://gilleain.blogspot.com/)
 as a proof of principle.
 
-The code is almost identical to the code for [rendering molecules as PNG](http://chem-bla-ics.blogspot.com/2010/04/cdk-jchempaint-1-rendering-molecules.html).
+The code is almost identical to the code for [rendering molecules as PNG <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/04/05/cdk-jchempaint-1-rendering-molecules.html).
 We just swap the AWTDrawVisitor for the SVGGenerator:
 
 <pre>-renderer.paint(triazole, new AWTDrawVisitor(g2));

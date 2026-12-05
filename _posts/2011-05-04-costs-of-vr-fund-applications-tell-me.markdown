@@ -5,6 +5,7 @@ date:   2011-05-04
 blogger-link: https://chem-bla-ics.blogspot.com/2011/05/costs-of-vr-fund-applications-tell-me.html
 doi: 10.59350/bfadw-7qf31
 tags: science
+modified_date: 2026-12-05
 ---
 
 One of the main Swedish funding agencies is called the [Vetenskaprädet](http://vr.se/)
@@ -22,4 +23,4 @@ learn to write grant applications... well spent indeed!
 Now, I truly hope I am making some stupid mistake in my argumentation here...
 I don't like to thing what that amount of funding in one year could do for Open
 Source cheminformatics... (Oh, and this excludes the money needed to actually
-read these proposals, though [they do not actually read all](http://chem-bla-ics.blogspot.com/2010/11/more-fails-aka-no-vr-grant-awarded.html).)
+read these proposals, though [they do not actually read all <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/11/22/more-fails-aka-no-vr-grant-awarded.html).)

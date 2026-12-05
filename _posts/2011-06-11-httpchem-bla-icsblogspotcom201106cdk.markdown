@@ -5,6 +5,7 @@ date:   2011-06-11 00:20
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/httpchem-bla-icsblogspotcom201106cdk.html
 doi: 10.59350/4z7et-zpb15
 tags: cdk cheminf java jchempaint
+modified_date: 2026-12-05
 ---
 
 
@@ -15,10 +16,10 @@ has an implementation for rendering molecules. Nothing more, nothing less. The
 [JChemPaint applet](https://sourceforge.net/apps/mediawiki/cdk/index.php?title=JChemPaint)
 is based on this code base, an I blogged earlier a few code snippets:
 
-* [CDK-JChemPaint #1: rendering molecules](http://chem-bla-ics.blogspot.com/2010/04/cdk-jchempaint-1-rendering-molecules.html)
-* [CDK-JChemPaint #2: rendering reactions](http://chem-bla-ics.blogspot.com/2010/04/cdk-jchempaint-2-rendering-reactions.html)
+* [CDK-JChemPaint #1: rendering molecules <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/04/05/cdk-jchempaint-1-rendering-molecules.html)
+* [CDK-JChemPaint #2: rendering reactions <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/04/05/cdk-jchempaint-2-rendering-reactions.html)
   (*not* part of renderbasic!)
-* [CDK-JChemPaint #3: rendering parameters](http://chem-bla-ics.blogspot.com/2010/04/cdk-jchempaint-3-rendering-parameters.html)
+* [CDK-JChemPaint #3: rendering parameters <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/04/05/cdk-jchempaint-3-rendering-parameters.html)
   (how to change the looks)
 * [CDK-JChemPaint #4: embedding the renderer in a Swing panel](http://chem-bla-ics.blogspot.com/2010/04/cdk-jchempaint-4-embedding-renderer.html)
 * [CDK-JChemPaint #5: the Groovy-JChemPaint](http://chem-bla-ics.blogspot.com/2010/04/cdk-jchempaint-5-groovy-jchempaint.html)
