@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "From the archives: my ICCS 2005 poster"
-date:   2011-06-25
+date:   2011-06-25 00:20
 modified_date: 2026-09-27
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/from-archives-my-iccs-2005-poster.html
 doi: 10.59350/n4hbf-t3t23
