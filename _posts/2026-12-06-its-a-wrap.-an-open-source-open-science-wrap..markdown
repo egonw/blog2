@@ -5,10 +5,10 @@ date:   2026-12-06 00:10
 doi: 10.59350/bmt42-q6c58
 tags: openscience orcid
 image: /assets/images/opensciencewrapped.png
-#comments:
-#  host: social.edu.nl
-#  username: egonw
-#  id: ...
+comments:
+  host: social.edu.nl
+  username: egonw
+  id: 117740571695614809
 ---
 
 It is the end of the year. Time to reflect. And the popular way of doing this is an overview of activity in the past year.
