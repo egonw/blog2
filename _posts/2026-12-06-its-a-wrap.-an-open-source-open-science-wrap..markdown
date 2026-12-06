@@ -1,0 +1,62 @@
+---
+layout: post
+title:  "It's a Wrap. An open source Open Science Wrap."
+date:   2026-12-06 00:10
+doi: 10.59350/bmt42-q6c58
+tags: openscience
+image: /assets/images/opensciencewrapped.png
+#comments:
+#  host: social.edu.nl
+#  username: egonw
+#  id: ...
+---
+
+It is the end of the year. Time to reflect. And the popular way of doing this is an overview of activity in the past year.
+There is much to say against it, and it is also fun. It has an element of gamification. If we can promote Open Science with that,
+it cannot be wrong. Right? I need to add the DOI later, but actually, it turns out that gamification in teaching has a strong
+negative impact on intrinsic motivation. I will come back on that study.
+
+But there was no *Open Science Wrapped*. I want to see my 2026 impact on Open Science. What did I do? What did I contribute?
+Across the many dimensions of Open Science? In the past, I have [run a Winter Solstice Challenge](https://chem-bla-ics.linkedchemistry.info/2017/11/26/winter-solstice-challenge-what-is-your.html)
+to promote Open Science ideas. It had a winner. So, what if I vibecoded a *Open Science Wrapped*?
+
+# The Open Science Wrapped
+
+Well, there is an [Open Science Wrapped](https://egonw.github.io/oswrapped/) now:
+
+![](/assets/images/opensciencewrapped.png)
+
+The code is created with the help of Opus 5.5, and I totally get it why you want to stay away from it. The platform is written
+with the help of Claude, but does not use Claude otherwise. What is uses, however, is the following open infrastructures
+that help us create an open science reality:
+
+- [BioHackrXiv index](https://index.biohackrxiv.org/): BioHackrXiv preprints that OpenAlex misses
+- [Bluesky](https://bsky.app/): posts, reposts, likes and followers
+- [Crossref](https://www.crossref.org/): open peer reviews, and the dates of BioHackrXiv preprints
+- [DataCite](https://datacite.org/): datasets, software, slide decks, posters and open methods
+- [GBIF](https://www.gbif.org/): biodiversity records the person observed or identified
+- [GitHub](https://github.com/), [GitLab](https://gitlab.com/) and [Codeberg](https://codeberg.org/): code repositories and their CITATION.cff
+- [Mastodon](https://joinmastodon.org/) and other fediverse servers: posts, boosts, favourites and followers
+- [Nanopublication network](https://nanopub.net/), through [Nanopub Query](https://query.knowledgepixels.com/): nanopublications
+- [NASA Solar Dynamics Observatory](https://sdo.gsfc.nasa.gov/): the sunspots in the day sky
+- [OpenAlex](https://openalex.org/): works, articles, preprints, open access status and citations
+- [OpenCitations](https://opencitations.net/): citations in the year to data, software and blog posts
+- [ORCID](https://orcid.org/): peer review records, and the websites and social media links in the record
+- [PeerTube](https://joinpeertube.org/): videos and views
+- [PREreview](https://prereview.org/): reviews of preprints, through Zenodo
+- [Rogue Scholar](https://rogue-scholar.org/): blog posts
+- [Wikidata](https://www.wikidata.org/), through the [Wikidata Query Service](https://query.wikidata.org/): the person's item, their Wikimedia username and social media accounts
+- [Wikimedia Commons](https://commons.wikimedia.org/): openly licensed uploads
+- [Wikipedia](https://www.wikipedia.org/): edits, and pages that cite the person's DOIs
+- [XTools](https://xtools.wmcloud.org/): edit counts
+- [Zenodo](https://zenodo.org/): datasets, software releases, slide decks and posters
+
+The result is a nice shareable profile, with a summarizing card, and a full profile with some, imho, positive
+open science practices:
+
+[![](/assets/images/opensciencewrapped_me.png)](https://egonw.github.io/oswrapped/wraps/2026/0000-0001-7542-0286/)
+
+You can [request a wrap here](https://github.com/egonw/oswrapped/issues/new?template=wrap-request.yml).
+
+Final note. In my experience, these vibecoding tools are addictive. After peer pressure, professional need to explore, and a general *too-few-people-give-a-f*,
+I found myself (mildly) addicted to vibecoding.
