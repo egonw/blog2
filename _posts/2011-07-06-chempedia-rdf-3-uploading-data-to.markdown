@@ -2,6 +2,7 @@
 layout: post
 title:  "ChemPedia-RDF #3: Uploading data to Kasabi"
 date:   2011-07-06
+modified_date: 2026-12-06
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/chempedia-rdf-3-uploading-data-to.html
 doi: 10.59350/9z9jd-m8b22
 image: /blog/assets/images/kasabiChemPedia.png
@@ -78,4 +79,4 @@ was working nicely. It's not perfect yet, and I think I will tune things a bit
 more, and start using [CHEMINF](http://bioportal.bioontology.org/ontologies/1444)
 too. But, if not mistaken, I have now qualified for this badge :)
 
-![five star open Web data](http://lab.linkeddata.deri.ie/2010/lod-badges/img/data-badge-5.png)
+![five star open Web data](/blog/assets/images/data-badge-5.png)
