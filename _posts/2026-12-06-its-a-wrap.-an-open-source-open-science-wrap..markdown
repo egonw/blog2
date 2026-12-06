@@ -3,7 +3,7 @@ layout: post
 title:  "It's a Wrap. An open source Open Science Wrap."
 date:   2026-12-06 00:10
 doi: 10.59350/bmt42-q6c58
-tags: openscience
+tags: openscience orcid
 image: /assets/images/opensciencewrapped.png
 #comments:
 #  host: social.edu.nl
