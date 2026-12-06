@@ -1,0 +1,58 @@
+---
+layout: post
+title:  "Schema.org Statistics for Bioschemas"
+date:   2026-12-06
+doi: 10.59350/agwcf-e8b29
+tags: cheminf bioschemas elixir
+image: /assets/images/bioschemase_use_stats.png
+#comments:
+#  host: social.edu.nl
+#  username: egonw
+#  id: ...
+---
+
+Yesterday, I ran into a new feature on the [schema.org](https://schema.org/) website. It now shows how many domains
+use a particular schema.org type, for example for [ChemicalSubstance](https://schema.org/ChemicalSubstance):
+
+![](/assets/images/bioschemase_use_stats.png)
+
+I cannot click that usage badge to see which domains those are, but it is a start. This feature is new, tho I
+had missed the [April blog post](https://blog.schema.org/2026/06/04/announcing-the-schema-org-usage-statistics-dataset/)
+about it. The data is available [in this GitHub folder](https://github.com/schemaorg/schemaorg/tree/main/data/public_stats/google).
+
+I got introduced to [Bioschemas](https://bioschemas.org/) around early 2018. We then started using it to
+[annotated training materials for toxicology](https://www.dtls.nl/2018/07/19/toxicology-data-management-tutorials-automatically-collected-by-european-training-portal-tess/).
+Later that year, at the [2018 ELIXIR BioHackathon](https://elixir-europe.org/events/biohackathon-2018-paris),
+[Alasdair Gray](https://github.com/AlasdairGray) and [Ricardo Arcila](https://github.com/ricardoaat) introduced
+me to the [MolecularEntity](https://schema.org/MolecularEntity) type and profiles
+they were working on. We realized that nanomaterials could not be represented by this type well,
+and we needed *ChemicalSubstance*. We also started playing with
+[annotating BioConductor Vignettes](https://chem-bla-ics.linkedchemistry.info/2019/04/03/bioschemas-creativework-annotation-in.html)
+with BioSchemas.
+
+Finally, in 2021 the first Bioschemas types and profiles were [accepted](https://bioschemas.org/news/2021-07-07-Schema.orgIntegration)
+[into schema.org](https://schema.org/docs/releases.html#v13.0)!
+
+So, now we know how much the have been taken up. Well, we sort of already had some idea, because Bioschemas
+[has been tracking deploys](https://bioschemas.org/developer/liveDeploys). But these new numbers indicate how
+many domains are indexed by Google and found to have these profiles
+([source](https://raw.githubusercontent.com/schemaorg/schemaorg/refs/heads/main/data/public_stats/google/2026_11.csv)):
+
+| Profile | Usage |
+|---------|-------|
+| [BioChemEntity](https://schema.org/BioChemEntity) | < 1K Domains |
+| [ChemicalSubstance](https://schema.org/ChemicalSubstance) | 1K - 10K Domains |
+| [Gene](https://schema.org/Gene) | < 1K Domains |
+| [MolecularEntity](https://schema.org/MolecularEntity) | < 1K Domains |
+| [Protein](https://schema.org/Protein) | < 1K Domains |
+| [Taxon](https://schema.org/Taxon) | < 1K Domains |
+
+Now, *< 1K Domains* does not say much. That can still be millions of webpages. Second, the number of
+life sciences databases is not that high, so how many domains should we expect. Of course, I would love
+the long tail of small knowledge bases, blogs, and research group websites to also use the life sciences
+schema.org types.
+
+But it also makes the usage bin for *ChemicalSubstance* all the more fascinating! More than 1,000 domains
+are using the *ChemicalSubstance* I proposed at the ELIXIR Europe BioHackathon!
+
+I will save it for a later post to list where I am actively using which profiles.
