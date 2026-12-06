@@ -5,10 +5,10 @@ date:   2026-12-06
 doi: 10.59350/agwcf-e8b29
 tags: cheminf bioschemas elixir
 image: /assets/images/bioschemase_use_stats.png
-#comments:
-#  host: social.edu.nl
-#  username: egonw
-#  id: ...
+comments:
+  host: social.edu.nl
+  username: egonw
+  id: 117738575390688643
 ---
 
 Yesterday, I ran into a new feature on the [schema.org](https://schema.org/) website. It now shows how many domains
@@ -33,7 +33,7 @@ with BioSchemas.
 Finally, in 2021 the first Bioschemas types and profiles were [accepted](https://bioschemas.org/news/2021-07-07-Schema.orgIntegration)
 [into schema.org](https://schema.org/docs/releases.html#v13.0)!
 
-So, now we know how much the have been taken up. Well, we sort of already had some idea, because Bioschemas
+So, now we know how much they have been taken up. Well, we sort of already had some idea, because Bioschemas
 [has been tracking deploys](https://bioschemas.org/developer/liveDeploys). But these new numbers indicate how
 many domains are indexed by Google and found to have these profiles
 ([source](https://raw.githubusercontent.com/schemaorg/schemaorg/refs/heads/main/data/public_stats/google/2026_11.csv)):
