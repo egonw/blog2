@@ -6,9 +6,10 @@ blogger-link: https://chem-bla-ics.blogspot.com/2011/03/supplementary-files-publ
 doi: 10.59350/r7mp7-c8y19
 image: /assets/images/excel.png
 tags: excel publishing
+modified_date: 2026-12-06
 ---
 
-You must read [this previous post](http://chem-bla-ics.blogspot.com/2011/03/supplementary-files-publishing-and.html)
+You must read [this previous post <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/03/24/supplementary-files-publishing-and.html)
 first.
 
 Now, it is important to realize there are standards at many levels. Open specifications

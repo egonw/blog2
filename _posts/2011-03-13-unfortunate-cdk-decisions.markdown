@@ -5,6 +5,7 @@ date:   2011-03-13 00:10
 blogger-link: https://chem-bla-ics.blogspot.com/2011/03/unfortunate-cdk-decisions.html
 doi: 10.59350/nhf0n-h5687
 tags: cdk cheminf opensource
+modified_date: 2026-12-06
 ---
 
 Sometimes you make decisions which turn out unlucky. [Christoph](http://www.steinbeck-molecular.de/steinblog/),
@@ -13,11 +14,11 @@ ago (see [this photo](http://www.openscience.org/blog/?p=428) from Dan with
 his whiteboard where we wrote down our thoughts). The one I am talking about
 is not bad in itself, but the implementation is bad; bad in the sense that it
 makes it easy for other toolkits to make a difference in size and performance
-(see also [Quo vadis, CDK?](http://chem-bla-ics.blogspot.com/2010/09/quo-vadis-cdk.html)).
+(see also [Quo vadis, CDK? <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/09/26/quo-vadis-cdk.html)).
 
 The reason why I bring this up, is that I am answering a [question on the CCL
 mailing list](http://www.ccl.net/cgi-bin/ccl/message-new?2011+03+06+001) on
-how to convert a XYZ file into an adjacency matrix, and my [Groovy Cheminformatics](http://chem-bla-ics.blogspot.com/2011/02/groovy-cheminformatics.html)
+how to convert a XYZ file into an adjacency matrix, and my [Groovy Cheminformatics <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/02/06/groovy-cheminformatics.html)
 did not have a section on graph matrices yet. And I just ran into the issue
 that the CDK [XYZReader](http://pele.farmbio.uu.se/nightly/cdk-javadoc-1.5.0.git/org/openscience/cdk/io/XYZReader.html)
 only accepts an [IChemFile](http://pele.farmbio.uu.se/nightly/cdk-javadoc-1.5.0.git/org/openscience/cdk/interfaces/IChemFile.html).

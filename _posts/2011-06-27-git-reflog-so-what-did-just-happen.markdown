@@ -5,7 +5,7 @@ date:   2011-06-27
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/git-reflog-so-what-did-just-happen.html
 doi: 10.59350/xfsbb-qnr25
 tags: cdk git
-modified_date: 2026-12-05
+modified_date: 2026-12-06
 ---
 
 Chris Aniszczyk [made me aware](http://aniszczyk.org/2011/06/26/git-reflog-and-eclipse/)
@@ -32,7 +32,7 @@ of that patch. A unit test would help, and so would a review by the original
 author.
 
 So, the goal was to apply part of the patch. So, I downloaded Dmitry's patch
-from GitHub (see, [GitHub Tip: download commits as patches](http://chem-bla-ics.blogspot.com/2011/01/github-tip-download-commits-as-patches.html),
+from GitHub (see, [GitHub Tip: download commits as patches <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/01/30/github-tip-download-commits-as-patches.html),
 and the hash in the bug report). Then I applied it to my local repositort (5f8ecf9,
 see the above list). I undid the patch with 'git reset HEAD~1' (45b67e5) to
 make the patch unstaged. The I committed the two patch parts separately (cf399c8

@@ -5,16 +5,17 @@ date:   2011-06-14
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/importing-nanotoxicity-data-with-sparql.html
 doi: 10.59350/9w8b9-1n146
 tags: rstats rdf sparql toxicology
+modified_date: 2026-12-06
 ---
 
-Not so long ago I wrote about [[i]mporting RDF input in R for analysis](http://chem-bla-ics.blogspot.com/2011/04/importing-rdf-input-in-r-for-analysis.html).
+Not so long ago I wrote about [[i]mporting RDF input in R for analysis <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/04/28/importing-rdf-input-in-r-for-analysis.html).
 I am collecting nanotoxicology data in a [Semantic MediaWiki](http://semantic-mediawiki.org/wiki/Semantic_MediaWiki)
 with the [RDFIO extension](http://www.mediawiki.org/wiki/Extension:RDFIO) installed
 (by [Samuel](http://saml.rilspace.org/tags/semantic-mediawiki)), allowing me
 to SPARQL that data directly from R. There is nothing much structural to visualize
 at this moment, so I'm skipping the [Bioclipse](http://www.bioclipse.net) intermediate.
 I did show some visualization of the data itself in the wiki, [earlier this
-week](http://chem-bla-ics.blogspot.com/2011/06/plotting-rdf-data-with-semantic-media.html).
+week <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/06/09/plotting-rdf-data-with-semantic-media.html).
 
 Anyway, release 1.2 of [rrdf](http://cran.r-project.org/web/packages/rrdf/index.html)
 is on its way, adding a *sparql.remote* method for running SPARQL queries at

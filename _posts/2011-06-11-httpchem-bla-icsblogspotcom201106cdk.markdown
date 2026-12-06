@@ -5,7 +5,7 @@ date:   2011-06-11 00:20
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/httpchem-bla-icsblogspotcom201106cdk.html
 doi: 10.59350/4z7et-zpb15
 tags: cdk cheminf java jchempaint
-modified_date: 2026-12-05
+modified_date: 2026-12-06
 ---
 
 
@@ -21,10 +21,10 @@ is based on this code base, an I blogged earlier a few code snippets:
   (*not* part of renderbasic!)
 * [CDK-JChemPaint #3: rendering parameters <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/04/05/cdk-jchempaint-3-rendering-parameters.html)
   (how to change the looks)
-* [CDK-JChemPaint #4: embedding the renderer in a Swing panel](http://chem-bla-ics.blogspot.com/2010/04/cdk-jchempaint-4-embedding-renderer.html)
-* [CDK-JChemPaint #5: the Groovy-JChemPaint](http://chem-bla-ics.blogspot.com/2010/04/cdk-jchempaint-5-groovy-jchempaint.html)
+* [CDK-JChemPaint #4: embedding the renderer in a Swing panel <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/04/18/cdk-jchempaint-4-embedding-renderer.html)
+* [CDK-JChemPaint #5: the Groovy-JChemPaint <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/04/18/cdk-jchempaint-5-groovy-jchempaint.html)
   repository (described where to find the latest examples)
-* [CDK-JChemPaint #6: rendering atom numbers](http://chem-bla-ics.blogspot.com/2010/06/cdk-jchempaint-6-rendering-atom-numbers.html)
+* [CDK-JChemPaint #6: rendering atom numbers <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/06/10/cdk-jchempaint-6-rendering-atom-numbers.html)
 
 I**MPORTANT!** While important functionality got included, not everything is
 there yet. In particular, for Swing/AWT support, we still need to include the *renderawt*

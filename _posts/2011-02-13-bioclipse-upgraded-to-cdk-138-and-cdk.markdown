@@ -5,6 +5,7 @@ date:   2011-02-13
 blogger-link: https://chem-bla-ics.blogspot.com/2011/02/bioclipse-upgraded-to-cdk-138-and-cdk.html
 doi: 10.59350/126mb-ar353
 tags: bioclipse cdk jchempaint
+modified_date: 2026-12-06
 ---
 
 Yesterday I did some boring plumbing: I upgraded our GC/MS machines with new
@@ -55,4 +56,4 @@ messages...
 
 BTW, I also still have another, independent dependency issue to solve: the one
 for [Google's Guava](http://code.google.com/p/guava-libraries/), so that everyone
-can play with the [Bioclipse-Google interaction](http://chem-bla-ics.blogspot.com/2011/02/accessing-google-spreadsheets-from.html).
+can play with the [Bioclipse-Google interaction <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/02/02/accessing-google-spreadsheets-from.html).

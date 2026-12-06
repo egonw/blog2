@@ -5,11 +5,12 @@ date:   2011-05-06
 blogger-link: https://chem-bla-ics.blogspot.com/2011/05/chembl-rdf-now-linking-to-crossref.html
 doi: 10.59350/e75m1-n1652
 tags: chembl doi rdf
+modified_date: 2026-12-06
 ---
 
 [CrossRef](http://www.crossref.org/) [reported recently](http://www.crossref.org/CrossTech/2011/04/content_negotiation_for_crossr.html)
 they started supporting RDF, which is great news indeed! The [RDF version of
-ChEMBL I created](http://chem-bla-ics.blogspot.com/2011/04/chembl-09-as-rdf.html)
+ChEMBL I created <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/04/21/chembl-09-as-rdf.html)
 already contained the [DOI](http://en.wikipedia.org/wiki/Digital_object_identifier),
 so the [patch to link out](https://github.com/egonw/chembl.rdf/commit/a7c141d362f45ffbb2f4429fde91a220c4548cb3)
 was simple.

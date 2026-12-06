@@ -5,12 +5,12 @@ date:   2011-05-20
 blogger-link: https://chem-bla-ics.blogspot.com/2011/05/few-virtuoso-commands-i-learned-today.html
 doi: 10.59350/e3121-v6575
 tags: rdf virtuoso
-modified_date: 2026-12-05
+modified_date: 2026-12-06
 ---
 
-[Virtuoso](http://virtuoso.openlinksw.com/dataspace/dav/wiki/Main/) is [not](http://chem-bla-ics.blogspot.com/2009/11/linking-two-virtuoso-instances-to-one.html)
+[Virtuoso](http://virtuoso.openlinksw.com/dataspace/dav/wiki/Main/) is [not <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2009/11/20/linking-two-virtuoso-instances-to-one.html)
 [new <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2009/11/19/open-notebook-science-solubility-sparql.html)
-[to](http://chem-bla-ics.blogspot.com/2009/10/sparql-end-points-jena-and-bifcontains.html)
+[to <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2009/10/15/sparql-end-points-jena-and-bifcontains.html)
 [me <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2009/09/04/nmrshiftdb-enters-rdfopenmoleculesnet-2.html)
 (e.g. using it for the [ChEMBL-RDF SPARQL end point <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/02/09/chembl-rdf-1sparql-end-point.html)).
 The [Debian package](http://packages.debian.org/search?keywords=virtuoso-opensource)

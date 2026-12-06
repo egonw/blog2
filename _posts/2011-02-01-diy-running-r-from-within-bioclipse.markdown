@@ -6,13 +6,14 @@ blogger-link: https://chem-bla-ics.blogspot.com/2011/02/diy-running-r-from-withi
 doi: 10.59350/rqgjr-7b013
 image: /assets/images/bc26statsUpdateSite3.png
 tags: bioclipse chemometrics
+modified_date: 2026-12-06
 ---
 
 **Important: this blog post is about a development version of Bioclipse, not
 about the stable 2.4 series. See also Gilleain's comment for this post.**
 
 Arvid has done an excellent job in setting up [Hudson for Bioclipse](http://pele.farmbio.uu.se/hudson/),
-which is not so trivial as for Maven projects. With the [R functionality](http://chem-bla-ics.blogspot.com/2011/02/running-r-from-within-bioclipse.html)
+which is not so trivial as for Maven projects. With the [R functionality <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/02/01/running-r-from-within-bioclipse.html)
 I blogged about earlier today moved to the [bioclipse.statistics repository](https://github.com/bioclipse/bioclipse.statistics),
 things are automatically build when new patches hit the repository. And Hudson
 doesn't just compile the code, it also exports binaries. The main [Bioclipse](http://www.bioclipse.net/)
@@ -80,7 +81,7 @@ Other... menu:
 
 ![](/assets/images/bc26statsUpdateSite4.png)
 
-The *R Console* will then show up as view, as depicted in my [earlier post](http://chem-bla-ics.blogspot.com/2011/02/running-r-from-within-bioclipse.html).
+The *R Console* will then show up as view, as depicted in my [earlier post <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/02/01/running-r-from-within-bioclipse.html).
 
 Loading of libraries, like running *library("[rcdk](http://cran.r-project.org/web/packages/rcdk/index.html)")*
 or *library("[pls](http://cran.r-project.org/web/packages/pls/index.html)")*,

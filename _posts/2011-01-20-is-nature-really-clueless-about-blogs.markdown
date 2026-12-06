@@ -5,6 +5,7 @@ date:   2011-01-20
 blogger-link: https://chem-bla-ics.blogspot.com/2011/01/is-nature-really-clueless-about-blogs.html
 doi: 10.59350/3hbfp-6cr18
 tags: blogging nature publishing science twitter justdoi:10.1038/469286a
+modified_date: 2026-12-06
 ---
 
 My apologies for this rant in the early morning, but WTF?? (what the fuzz??)
@@ -20,7 +21,7 @@ read the intro a third time...)
 
 I'll have to read the full thing later, if that makes more sense. But is she
 clueless? Are all people clueless about blogging, tweeting, etc?? Remember [Royce
-Murray](http://chem-bla-ics.blogspot.com/2010/10/royce-murray-and-caveat-emptor.html)?
+Murray <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/10/16/royce-murray-and-caveat-emptor.html)?
 Has she actually read the *Trial by Twitter* only so recently?
 
 Dear Mandavilli, in case you do run into this blog post, here's my reply to

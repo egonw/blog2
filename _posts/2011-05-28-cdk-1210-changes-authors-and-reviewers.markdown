@@ -5,6 +5,7 @@ date:   2011-05-28
 blogger-link: https://chem-bla-ics.blogspot.com/2011/05/cdk-1210-changes-authors-and-reviewers.html
 doi: 10.59350/7shee-1m452
 tags: cdk cheminf git java
+modified_date: 2026-12-06
 ---
 
 [This](https://sourceforge.net/projects/cdk/files/cdk/1.2.10/) may very well
@@ -41,4 +42,4 @@ descriptor class.
 1  Egon Willighagen 
 </pre>
 
-(Git commands use are given [here](http://chem-bla-ics.blogspot.com/2011/05/cdk-129-changes-authors-and-reviewers.html))
+(Git commands use are given [here <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/05/21/cdk-129-changes-authors-and-reviewers.html))

@@ -6,9 +6,10 @@ blogger-link: https://chem-bla-ics.blogspot.com/2011/03/about-month-ago-i-blogge
 doi: 10.59350/cmk9x-bvx33
 image: /assets/images/atReport.png
 tags: cdk
+modified_date: 2026-12-06
 ---
 
-About a month ago, I blogged about [how to report new atom types](http://chem-bla-ics.blogspot.com/2011/02/adding-cdk-atom-type.html)
+About a month ago, I blogged about [how to report new atom types <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/02/24/adding-cdk-atom-type.html)
 the CDK has no knowledge about yet. Earlier this week I had a great overview
 from [Julio](http://juliopeironcely.com/) of a view phosphorus atom types, a
 PDF looking like this:

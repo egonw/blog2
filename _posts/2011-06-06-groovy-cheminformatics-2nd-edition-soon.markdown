@@ -5,9 +5,10 @@ date:   2011-06-06
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/groovy-cheminformatics-2nd-edition-soon.html
 doi: 10.59350/75p4z-31b80
 tags: cdk cdkbook cheminf chemistry groovy java publishing
+modified_date: 2026-12-06
 ---
 
-In February I released [the first edition](http://chem-bla-ics.blogspot.com/2011/02/groovy-cheminformatics.html)
+In February I released [the first edition <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/02/06/groovy-cheminformatics.html)
 of my book about writing cheminformatics software in the Groovy language using
 the [CDK](http://cdk.sf.net/). The booklet was thinner than I expected for 72
 pages (thin paper), which made the booklet look relatively expensive. Then again,

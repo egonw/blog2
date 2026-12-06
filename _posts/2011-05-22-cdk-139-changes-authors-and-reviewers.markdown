@@ -5,9 +5,10 @@ date:   2011-05-22
 blogger-link: https://chem-bla-ics.blogspot.com/2011/05/cdk-139-changes-authors-and-reviewers.html
 doi: 10.59350/sw1w8-htb77
 tags: cdk cheminf git java
+modified_date: 2026-12-06
 ---
 
-Hot on the heels of the [stable update 1.2.9](http://chem-bla-ics.blogspot.com/2011/05/cdk-129-changes-authors-and-reviewers.html),
+Hot on the heels of the [stable update 1.2.9 <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/05/21/cdk-129-changes-authors-and-reviewers.html),
 here is a new developers release. The 1.4.0 is still waiting for the basic (molecule)
 rendering of the CDK-JChemPaint patch to be submitted, but I think I will just
 submit it and see what happens. If rejected, I will release 1.4.0 without it.
@@ -22,7 +23,7 @@ fixes for perception when certain bits of information is missing from the input.
 Otherwise, it includes an improvement for the SMARTS query tool, a new AtomContainerManipulator
 extractSubstructure( IAtomContainer atomContainer, int... atomIndices) helper
 method, aromatic bond support for the HINReader, fixes in the PDB atom type
-table and improved PDB file IO, a [faster, aromaticity-independent fingerprinter](http://chem-bla-ics.blogspot.com/2010/07/new-cdk-default-fingerprinter.html),
+table and improved PDB file IO, a [faster, aromaticity-independent fingerprinter <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/07/16/new-cdk-default-fingerprinter.html),
 and a set of general bug fixes and performance improvements.
 
 **The Authors**

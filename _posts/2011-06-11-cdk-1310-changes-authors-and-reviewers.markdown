@@ -5,12 +5,13 @@ date:   2011-06-11 00:10
 blogger-link: https://chem-bla-ics.blogspot.com/2011/06/cdk-1310-changes-authors-and-reviewers.html
 doi: 10.59350/v2j1d-zhq98
 tags: cdk cheminf java
+modified_date: 2026-12-06
 ---
 
-Release 1.3.10 is not much different from [1.3.9](http://chem-bla-ics.blogspot.com/2011/05/cdk-139-changes-authors-and-reviewers.html),
+Release 1.3.10 is not much different from [1.3.9 <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/05/22/cdk-139-changes-authors-and-reviewers.html),
 as we are seriously converging towards CDK 1.4.0 now, with only the big CDK-JChemPaint
 renderbasic patch waiting. I'm hoping to merge that in this weekend, and to
-release the first Release Candidate then. The [2nd edition](http://chem-bla-ics.blogspot.com/2011/06/groovy-cheminformatics-2nd-edition.html)
+release the first Release Candidate then. The [2nd edition <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/06/11/groovy-cheminformatics-2nd-edition.html)
 of the Groovy Cheminformatics book, in fact, is already based on 1.3.10, which
 I [released a few days ago](http://sourceforge.net/projects/cdk/files/cdk%20%28development%29/1.3.10/).
 This release has the following changes, mostly contained bug fixes in the 1.2
