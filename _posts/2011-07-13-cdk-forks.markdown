@@ -5,10 +5,8 @@ date:   2011-07-13 00:10
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/cdk-forks.html
 doi: 10.59350/vcqdx-kxy72
 image: /blog/assets/images/cdkForks.png
-tags: ambit cdk
+tags: ambit cdk justdoi:10.1186/1758-2946-3-18 justdoi:10.1038/nchembio.187 justdoi:10.1002/jcc.21707
 ---
-
-![](/blog/assets/images/cdkForks.png)
 
 [Forking](http://en.wikipedia.org/wiki/Fork_%28software_development%29) is an
 important part of Open Source development, and forking is good. Of course, forks
@@ -18,6 +16,8 @@ if a project is forked, it means it is significant. On the other hand, it can
 also mean that the main project is too hard to work with. Maybe the [CDK](http://cdk.sf.net/)
 is that. Indeed, it's easier to not have your code peer-reviewed, and just fork.
 That is freedom. (There might be other reasons too.)
+
+![](/blog/assets/images/cdkForks.png)
 
 The CDK is forked. Forked several time, in fact. I have now started a [tracker
 on SourceForge](https://sourceforge.net/tracker/?group_id=20024&atid=2294833)
@@ -41,7 +41,3 @@ as class names that provide that functionality, so that the CDK community can
 share the burden of reintegrating this code.
 
 OK, enough for now.
-
-<span style="float: left; padding-bottom: 5px; padding-left: 5px; padding-right: 5px; padding-top: 5px;"><a href="http://www.researchblogging.org/"><img alt="ResearchBlogging.org" src="http://www.researchblogging.org/public/citation_icons/rb2_tiny.png" style="border: 0;"></a></span><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.jtitle=Journal+of+Cheminformatics&amp;rft_id=info%3Adoi%2F10.1186%2F1758-2946-3-18&amp;rfr_id=info%3Asid%2Fresearchblogging.org&amp;rft.atitle=AMBIT+RESTful+web+services%3A+an+implementation+of+the+OpenTox+application+programming+interface&amp;rft.issn=1758-2946&amp;rft.date=2011&amp;rft.volume=3&amp;rft.issue=1&amp;rft.spage=18&amp;rft.epage=&amp;rft.artnum=http%3A%2F%2Fwww.jcheminf.com%2Fcontent%2F3%2F1%2F18&amp;rft.au=Jeliazkova%2C+N.&amp;rft.au=Jeliazkov%2C+V.&amp;rfe_dat=bpr3.included=1;bpr3.tags=Biology%2CChemistry%2CMedicine%2CComputer+Science+%2F+Engineering%2CCheminformatics%2C+Bioinformatics%2C+Algorithms%2C+Databases%2C+Toxicology%2C+Theoretical+Chemistry%2C+Cheminformatics%2C+Bioinformatics">Jeliazkova, N., &amp; Jeliazkov, V. (2011). AMBIT RESTful web services: an implementation of the OpenTox application programming interface <span style="font-style: italic;">Journal of Cheminformatics, 3</span> (1) DOI: <a href="http://dx.doi.org/10.1186/1758-2946-3-18" rev="review">10.1186/1758-2946-3-18</a></span>  
-<span style="float: left; padding-bottom: 5px; padding-left: 5px; padding-right: 5px; padding-top: 5px;"><a href="http://www.researchblogging.org/"><img alt="ResearchBlogging.org" src="http://www.researchblogging.org/public/citation_icons/rb2_tiny.png" style="border: 0;"></a></span><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.jtitle=Nature+Chemical+Biology&amp;rft_id=info%3Adoi%2F10.1038%2Fnchembio.187&amp;rfr_id=info%3Asid%2Fresearchblogging.org&amp;rft.atitle=Interactive+exploration+of+chemical+space+with+Scaffold+Hunter&amp;rft.issn=1552-4450&amp;rft.date=2009&amp;rft.volume=5&amp;rft.issue=8&amp;rft.spage=581&amp;rft.epage=583&amp;rft.artnum=http%3A%2F%2Fwww.nature.com%2Fdoifinder%2F10.1038%2Fnchembio.187&amp;rft.au=Wetzel%2C+S.&amp;rft.au=Klein%2C+K.&amp;rft.au=Renner%2C+S.&amp;rft.au=Rauh%2C+D.&amp;rft.au=Oprea%2C+T.&amp;rft.au=Mutzel%2C+P.&amp;rft.au=Waldmann%2C+H.&amp;rfe_dat=bpr3.included=1;bpr3.tags=Biology%2CChemistry%2CMedicine%2CComputer+Science+%2F+Engineering%2CCheminformatics%2C+Bioinformatics%2C+Cheminformatics%2C+Pharmaceutical+Chemistry">Wetzel, S., Klein, K., Renner, S., Rauh, D., Oprea, T., Mutzel, P., &amp; Waldmann, H. (2009). Interactive exploration of chemical space with Scaffold Hunter <span style="font-style: italic;">Nature Chemical Biology, 5</span> (8), 581-583 DOI: <a href="http://dx.doi.org/10.1038/nchembio.187" rev="review">10.1038/nchembio.187</a></span>  
-<span style="float: left; padding-bottom: 5px; padding-left: 5px; padding-right: 5px; padding-top: 5px;"><a href="http://www.researchblogging.org/"><img alt="ResearchBlogging.org" src="http://www.researchblogging.org/public/citation_icons/rb2_tiny.png" style="border: 0;"></a></span><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.jtitle=Journal+of+Computational+Chemistry&amp;rft_id=info%3Adoi%2F10.1002%2Fjcc.21707&amp;rfr_id=info%3Asid%2Fresearchblogging.org&amp;rft.atitle=PaDEL-descriptor%3A+An+open+source+software+to+calculate+molecular+descriptors+and+fingerprints&amp;rft.issn=01928651&amp;rft.date=2011&amp;rft.volume=32&amp;rft.issue=7&amp;rft.spage=1466&amp;rft.epage=1474&amp;rft.artnum=http%3A%2F%2Fdoi.wiley.com%2F10.1002%2Fjcc.21707&amp;rft.au=Yap%2C+C.&amp;rfe_dat=bpr3.included=1;bpr3.tags=Biology%2CChemistry%2CMedicine%2CHealth%2CCheminformatics%2C+Bioinformatics%2C+Cheminformatics%2C+Computational+Biology">Yap, C. (2011). PaDEL-descriptor: An open source software to calculate molecular descriptors and fingerprints <span style="font-style: italic;">Journal of Computational Chemistry, 32</span> (7), 1466-1474 DOI: <a href="http://dx.doi.org/10.1002/jcc.21707" rev="review">10.1002/jcc.21707</a></span>
