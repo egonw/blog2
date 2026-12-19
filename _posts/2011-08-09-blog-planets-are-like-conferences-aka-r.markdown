@@ -4,7 +4,7 @@ title:  "Blog planets are like conferences... (aka R-bloggers.com)"
 date:   2011-08-09
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/blog-planets-are-like-conferences-aka-r.html
 doi: 10.59350/jrmck-0sr72
-image: /blog/assets/images/rBloggers.png
+image: /assets/images/rBloggers.png
 tags: blogging publishing rstats
 ---
 
@@ -26,7 +26,7 @@ site) are easy to reschedule. With a simple click I switch from [today's floor](
 (read: a web page) to a [room dedicated to me](http://www.r-bloggers.com/author/egon-willighagen/)
 (read: another web page).
 
-![](/blog/assets/images/rBloggers.png)
+![](/assets/images/rBloggers.png)
 
 There are many other of these conference I attend, including [Planet CDK](http://pele.farmbio.uu.se/planetcdk/),
 [Planet Bioclipse](http://planet.bioclipse.net/), [Chemical blogspace](http://cb.openmolecules.net/)

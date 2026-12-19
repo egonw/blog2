@@ -6,7 +6,7 @@ modified_date: 2026-12-06
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/smiles-generation.html
 doi: 10.59350/t0qb7-c9018
 tags: cheminf smiles
-image: /blog/assets/images/smilesGeneration.png
+image: /assets/images/smilesGeneration.png
 ---
 
 I'm updating my [Groovy Cheminformatics](http://www.lulu.com/product/paperback/groovy-cheminformatics-with-the-chemistry-development-kit/15996659)
@@ -18,4 +18,4 @@ a new chapter on 2D rendering based on [two](http://chem-bla-ics.blogspot.com/20
 blog posts, a code example for aromaticity detection, and a section on how to
 read and write SMILES, as shown in the screenshot.
 
-![](/blog/assets/images/smilesGeneration.png)
+![](/assets/images/smilesGeneration.png)

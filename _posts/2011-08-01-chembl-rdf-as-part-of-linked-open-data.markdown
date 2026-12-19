@@ -4,7 +4,7 @@ title:  "ChEMBL-RDF as part of the Linked Open Data cloud?"
 date:   2011-08-01
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/chembl-rdf-as-part-of-linked-open-data.html
 doi: 10.59350/p6k26-6cn94
-image: /blog/assets/images/ckanLODValidator.png
+image: /assets/images/ckanLODValidator.png
 tags: chembl opendata rdf sparql
 ---
 
@@ -16,7 +16,7 @@ how the [ChEMBL](https://www.ebi.ac.uk/chembldb/) data (CC-SA-BY) is linked
 to [other LOD resources](http://ckan.net/tag/lod). This process is conveniently
 supported by a [validator](http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/validate.php?package=farmbio-chembl):
 
-![](/blog/assets/images/ckanLODValidator.png)
+![](/assets/images/ckanLODValidator.png)
 
 The links out are mostly to various data sets of [Bio2RDF](http://bio2rdf.org/).
 SPARQL helps me count the number of links to other LOD nodes. A typical query

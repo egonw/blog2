@@ -5,7 +5,7 @@ date:   2011-07-06
 modified_date: 2026-12-06
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/chempedia-rdf-3-uploading-data-to.html
 doi: 10.59350/9z9jd-m8b22
-image: /blog/assets/images/kasabiChemPedia.png
+image: /assets/images/kasabiChemPedia.png
 tags: chempedia kasabi rdf sparql
 ---
 
@@ -14,7 +14,7 @@ outcome](http://chem-bla-ics.blogspot.com/2011/07/chempedia-rdf-2-kasabi.html),
 I'll give a short walk through on how [the data](http://beta.kasabi.com/dataset/chempedia-rdf)
 ended up there.
 
-![](/blog/assets/images/kasabiChemPedia.png)
+![](/assets/images/kasabiChemPedia.png)
 
 First, I [registered](http://beta.kasabi.com/user/register). Easy. No [OpenID](http://en.wikipedia.org/wiki/OpenID)
 yet, and I do hope they will add that. But you already got one, because you
@@ -28,7 +28,7 @@ the license, and left the rest empty.
 The next step is to subscribe to all five APIs yourself, which you can do with
 the button on the right:
 
-![](/blog/assets/images/kasabiActions.png)
+![](/assets/images/kasabiActions.png)
 
 I skipped the Upload Data button. I used [curl](http://en.wikipedia.org/wiki/CURL)
 instead. The actual command I used (except I used my real API key), looks like:
@@ -79,4 +79,4 @@ was working nicely. It's not perfect yet, and I think I will tune things a bit
 more, and start using [CHEMINF](http://bioportal.bioontology.org/ontologies/1444)
 too. But, if not mistaken, I have now qualified for this badge :)
 
-![five star open Web data](/blog/assets/images/data-badge-5.png)
+![five star open Web data](/assets/images/data-badge-5.png)

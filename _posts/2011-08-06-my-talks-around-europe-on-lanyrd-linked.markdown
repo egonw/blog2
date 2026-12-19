@@ -4,7 +4,7 @@ title:  "My Talks around Europe on Lanyrd linked to SlideShare"
 date:   2011-08-06
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/my-talks-around-europe-on-lanyrd-linked.html
 doi: 10.59350/q4g9a-7vz26
-image: /blog/assets/images/speakingHistory.png
+image: /assets/images/speakingHistory.png
 tags:
 ---
 
@@ -17,9 +17,9 @@ so I linked the slides for most of my presentations.
 
 This is what my speaking history looks like:
 
-![](/blog/assets/images/speakingHistory.png)
+![](/assets/images/speakingHistory.png)
 
 And this is what a [slide deck embedded](http://lanyrd.com/2005/annual-meeting-nwo-cw-section-analytical-chemistry/slides/)
 on Lanyrd looks like:
 
-![](/blog/assets/images/speakingHistory1.png)
+![](/assets/images/speakingHistory1.png)

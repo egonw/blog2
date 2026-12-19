@@ -5,7 +5,7 @@ date:   2011-07-13
 modified_date: 2026-12-11
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/cdk-url-shortener-openbugs-and.html
 doi: 10.59350/edzjk-g5m36
-image: /blog/assets/images/urlShort.png
+image: /assets/images/urlShort.png
 tags: cdk sourceforge
 ---
 
@@ -21,4 +21,4 @@ quick access to all open bugs and all open patches:
 This is the current [full list](https://sourceforge.net/apps/sfurl/cdk/list.php),
 but any CDK admin can add more. So, send in your requests.
 
-![](/blog/assets/images/urlShort.png)
+![](/assets/images/urlShort.png)

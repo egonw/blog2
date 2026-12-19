@@ -4,7 +4,7 @@ title:  "Embedding remote JSON data in MediaWiki pages"
 date:   2011-08-03
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/embedding-remote-json-data-in-mediawiki.html
 doi: 10.59350/3q7vc-det28
-image: /blog/assets/images/tbHomepage.png
+image: /assets/images/tbHomepage.png
 tags: json sparql twitter
 ---
 
@@ -20,7 +20,7 @@ not distinguish between them :(
 Anyway, the obvious application it to show your [last tweets](https://twitter.com/#!/egonwillighagen/)
 on your MediaWiki homepage. Right?
 
-![](/blog/assets/images/tbHomepage.png)
+![](/assets/images/tbHomepage.png)
 
 The source for this content looks like:
 

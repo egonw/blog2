@@ -4,7 +4,7 @@ title:  "Plotting molecular properties for (sub)sets"
 date:   2011-08-10
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/plotting-molecular-properties-for.html
 doi: 10.59350/99wns-dg688
-image: /blog/assets/images/plotPropDens.png
+image: /assets/images/plotPropDens.png
 tags: cdk cheminf rstats toxicology
 ---
 
@@ -25,7 +25,7 @@ it?) to make a plot. That is, I just want to do something like:
 
 And now I can. The result looks something like:
 
-![](/blog/assets/images/plotPropDens.png)
+![](/assets/images/plotPropDens.png)
 
 Not much difference in this plot. The colors can be changed, if you like, overwriting
 the [rainbow](http://stat.ethz.ch/R-manual/R-patched/library/grDevices/html/palettes.html)

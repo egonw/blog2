@@ -4,7 +4,7 @@ title:  "CDK Forks"
 date:   2011-07-13 00:10
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/cdk-forks.html
 doi: 10.59350/vcqdx-kxy72
-image: /blog/assets/images/cdkForks.png
+image: /assets/images/cdkForks.png
 tags: ambit cdk justdoi:10.1186/1758-2946-3-18 justdoi:10.1038/nchembio.187 justdoi:10.1002/jcc.21707
 ---
 
@@ -17,7 +17,7 @@ also mean that the main project is too hard to work with. Maybe the [CDK](http:/
 is that. Indeed, it's easier to not have your code peer-reviewed, and just fork.
 That is freedom. (There might be other reasons too.)
 
-![](/blog/assets/images/cdkForks.png)
+![](/assets/images/cdkForks.png)
 
 The CDK is forked. Forked several time, in fact. I have now started a [tracker
 on SourceForge](https://sourceforge.net/tracker/?group_id=20024&atid=2294833)

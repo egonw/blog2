@@ -4,7 +4,7 @@ title:  "Hacking Bioclipse scripts in Groovy"
 date:   2011-08-06
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/hacking-bioclipse-scripts-in-groovy.html
 doi: 10.59350/a5ddr-gxb29
-image: /blog/assets/images/BSLGroovy.png
+image: /assets/images/BSLGroovy.png
 tags: bioclipse groovy javascript
 ---
 
@@ -20,7 +20,7 @@ And it still worked! On the train back home I cleaned up the code to use a separ
 console window, separate threads, etc, so that you can have a Groovy and a JavaScript
 console running in parallel (they do not share variables):
 
-![](/blog/assets/images/BSLGroovy.png)
+![](/assets/images/BSLGroovy.png)
 
 The print command still routes the text to something undefined, instead of the
 console.But it mostly works the same as with the JavaScript console, and all
