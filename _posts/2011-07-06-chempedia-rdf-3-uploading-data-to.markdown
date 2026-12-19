@@ -10,7 +10,7 @@ tags: chempedia kasabi rdf sparql
 ---
 
 OK, now that you have seen [the
-outcome](http://chem-bla-ics.blogspot.com/2011/07/chempedia-rdf-2-kasabi.html),
+outcome <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/07/06/chempedia-rdf-2-kasabi.html),
 I'll give a short walk through on how [the data](http://beta.kasabi.com/dataset/chempedia-rdf)
 ended up there.
 

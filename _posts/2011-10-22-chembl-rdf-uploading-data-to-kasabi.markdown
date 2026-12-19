@@ -5,9 +5,10 @@ date:   2011-10-22
 blogger-link: https://chem-bla-ics.blogspot.com/2011/10/chembl-rdf-uploading-data-to-kasabi.html
 tags: kasabi chembl semweb
 doi: 10.59350/k1860-kks41
+modified_date: 2026-12-19
 ---
 
-I reported earlier how to I [uploaded the ChemPedia (RIP) data onto Kasabi](http://chem-bla-ics.blogspot.com/2011/07/chempedia-rdf-3-uploading-data-to.html).
+I reported earlier how to I [uploaded the ChemPedia (RIP) data onto Kasabi <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/07/06/chempedia-rdf-3-uploading-data-to.html).
 But for ChEMBL-RDF I have used the [pytassium](https://github.com/iand/pytassium) tool, not just because it has a cool name :) I discovered yesterday,
 however, that I did not write down in this lab notebook, what steps I needed to take to reproduce it. And I just wanted to uploaded new triples to the
 [ChEMBL-RDF data set on Kasabi](http://kasabi.com/dataset/chembl-rdf).

@@ -5,6 +5,7 @@ date:   2011-08-02
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/toxbank-and-seurat-1.html
 doi: 10.59350/q1y31-r3r85
 tags: toxbank toxicology
+modified_date: 2026-12-19
 ---
 
 **Update**: these are my personal experiences, and do not reflect that of other
@@ -27,9 +28,9 @@ IP. It slows us down; it inhibits new collaborations and thus serendipity. Naive
 and idealistic as I am, I say this is bad for science.
 
 But, the community is positive about Open nowadays, one achievement of the *gold
-Open Access* journals, I guess, and we hosted a [workshop on Open Data recently](http://chem-bla-ics.blogspot.com/2011/05/online-seurat-workshop-open-data-what.html)
+Open Access* journals, I guess, and we hosted a [workshop on Open Data recently <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/05/03/online-seurat-workshop-open-data-what.html)
 too, which was well attended. People realize that openly sharing data has a
-role in science (see also [this post](http://chem-bla-ics.blogspot.com/2011/03/toxbank-data-warehouse-for.html)).
+role in science (see also [this post <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/03/08/toxbank-data-warehouse-for.html)).
 
 Anyway, the goals are great of [SEURAT-1](http://www.seurat-1.eu/). There now
 is an official website, and I am pretty sure I am not disclosing any trade secrets.

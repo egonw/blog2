@@ -5,6 +5,7 @@ date:   2011-08-07
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/usability.html
 doi: 10.59350/sj5gm-yth25
 tags: bioclipse bioinfo cdk cheminf eclipse jmol knime myexperiment opentox rstats taverna
+modified_date: 2026-12-19
 ---
 
 **Usability**. I am not an expert in [Human-Computer Interaction](http://en.wikipedia.org/wiki/Human-computer_interaction)
@@ -57,7 +58,7 @@ warehouses, etc. An agreement on what users are being target are core to the
 analysis. [Bioclipse](http://www.bioclipse.net/) is example software where multiple
 user types are targeted: the visually oriented human (that will use the graphical
 user interface (GUI), like the [Bioclipse-OpenTox one](http://barryhardy.blogs.com/theferryman/2011/03/the-tamboti-tree-use-case-bioclipse-meets-opentox.html)),
-and people who want full control (and use a [scripting](http://chem-bla-ics.blogspot.com/2011/05/my-slides-for-this-afternoons-bioclipse.html)
+and people who want full control (and use a [scripting <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/05/25/my-slides-for-this-afternoons-bioclipse.html)
 language).
 
 Once the user types are defined, we can start think about data flow and how
@@ -84,7 +85,7 @@ know a bit about programming, scripts are a perfect tool to teach others about
 how your product works. This is why projects like [MyExperiment](http://www.myexperiment.org/)
 exist: to share scripts (and workflows of course, but those are just graphical
 scripts). The are explicit, show what is happening, etc, and thus are the most
-informative means to get your message across. This is why my [Groovy Cheminformatics](http://chem-bla-ics.blogspot.com/2011/07/groovy-cheminformatics-3rd-edition.html)
+informative means to get your message across. This is why my [Groovy Cheminformatics <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/07/31/groovy-cheminformatics-3rd-edition.html)
 book is full of scripts too. For GUIs, screencasts server pretty much the same
 role, but are much less interactive: you cannot pause a screenshot just to see
 what happens if you hit that other button at that exact same time, limiting

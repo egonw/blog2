@@ -5,6 +5,7 @@ date:   2011-07-03
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/cdk-140-changes-authors-and-reviewers.html
 doi: 10.59350/17dth-sad58
 tags: cdk cheminf java
+modified_date: 2026-12-19
 ---
 
 The time has come. With the help of [Rajarshi](http://blog.rguha.net/), [Gilleain](http://gilleain.blogspot.com/),
@@ -15,7 +16,7 @@ like all those other TCTATR posts, I will just list *the changes, the authors,
 and the reviewers* for this particular release. Also special thanx to the various
 users who sent in bug reports and even small patches, like Dmitry and Jonty!
 
-Since [1.3.12](http://chem-bla-ics.blogspot.com/2011/06/cdk-1312-changes.html),
+Since [1.3.12 <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/06/19/cdk-1312-changes.html),
 mostly bug fixes have been made. Glancing over the below list, I do not see
 much that really stands out. Here is the full list:
 

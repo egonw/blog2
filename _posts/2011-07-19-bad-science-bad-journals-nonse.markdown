@@ -5,6 +5,7 @@ date:   2011-07-19
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/bad-science-bad-journals-nonse.html
 doi: 10.59350/fhtr1-7xz12
 tags: cheminf publishing justdoi:10.1021/ci100338j
+modified_date: 2026-12-19
 ---
 
 There is a rather interesting, and very important [discussion](http://blueobelisk.shapado.com/questions/nonsense-article)
@@ -41,7 +42,7 @@ other words), but doubt that can be true (and tend to disagree), if we see so
 much literature where we question the usefulness, even in the JCIM.
 
 **Option 1:** Write the journal with a commentary or letter.
-It seems, however, this is not frequently done. Indeed, I chose [not to do this](http://chem-bla-ics.blogspot.com/2010/06/looking-at-your-statistical-models.html)
+It seems, however, this is not frequently done. Indeed, I chose [not to do this <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/06/20/looking-at-your-statistical-models.html)
 either. The barrier is large: suspicion is not good enough, and you have to
 provide rock-solid proof. Ah, but that is hard, in a field where reproducibility
 itself is at a low level (see our [Blue Obelisk paper](http://pubs.acs.org/doi/abs/10.1021/ci050400b)),

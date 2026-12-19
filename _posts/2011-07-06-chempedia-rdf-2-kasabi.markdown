@@ -2,7 +2,7 @@
 layout: post
 title:  "ChemPedia-RDF #2: Kasabi"
 date:   2011-07-06
-modified_date: 2024-12-29
+modified_date: 2026-12-19
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/chempedia-rdf-2-kasabi.html
 tags: semweb kasabi chemistry
 image: /assets/images/kasabi.png
@@ -35,7 +35,7 @@ Now, the APIs I do understand include this SPARQL end point (remember to add you
 
 [http://labs.kasabi.com/explorer/sparql/sparql-endpoint-chempedia-rdf](http://labs.kasabi.com/explorer/sparql/sparql-endpoint-chempedia-rdf)
 
-And the Linked Data feature. In the [next post](http://chem-bla-ics.blogspot.com/2011/07/chempedia-rdf-3-uploading-data-to.html), I will
+And the Linked Data feature. In the [next post <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/07/06/chempedia-rdf-3-uploading-data-to.html), I will
 explain how I tweaked the original data, how I uploaded it, and how this resulted in the dereferencable resources, like:
 
 [http://data.kasabi.com/dataset/chempedia-rdf/substances/2-2595-7562-8125.html](http://data.kasabi.com/dataset/chempedia-rdf/substances/2-2595-7562-8125.html)

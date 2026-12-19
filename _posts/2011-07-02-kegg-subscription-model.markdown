@@ -34,7 +34,7 @@ the KEGG data freely (as in free beer!).
 Closely related to this is that multiple independent academic groups are using
 KEGG data, and have set up new metabolism-related websites, including the [Human
 Metabolic Atlas](http://friendfeed.com/scientwists/8d148f0b/egon-willighagen-human-metabolic-atlas-used),
-[BioMeta](http://chem-bla-ics.blogspot.com/2007/01/cdk-workshop-day-2.html),
+[BioMeta <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2007/01/30/cdk-workshop-day-2.html),
 and many, many more. On top of that, there are many alternative database which
 provide the same kind of information, which will attract the lurking bioinformatician
 who does not have 2000 dollar to run a quick pathway enrichment test. That is,

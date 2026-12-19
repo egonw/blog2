@@ -6,6 +6,7 @@ blogger-link: https://chem-bla-ics.blogspot.com/2011/08/hacking-bioclipse-script
 doi: 10.59350/a5ddr-gxb29
 image: /assets/images/BSLGroovy.png
 tags: bioclipse groovy javascript
+modified_date: 2026-12-19
 ---
 
 Users are demanding. Peter (of [Specs](http://www.specs.net/)) and I chatted
@@ -15,7 +16,7 @@ I do not know how to do that with either Bioclipse managers, nor with JavaScript
 
 So, I look up an old patch that updated the JavaScript console to use [Groovy](http://groovy.codehaus.org/)
 instead (which I also use in my Groovy Cheminformatics book, which just had
-a [third edition out](http://chem-bla-ics.blogspot.com/2011/07/groovy-cheminformatics-3rd-edition.html)).
+a [third edition out <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/07/31/groovy-cheminformatics-3rd-edition.html)).
 And it still worked! On the train back home I cleaned up the code to use a separate
 console window, separate threads, etc, so that you can have a Groovy and a JavaScript
 console running in parallel (they do not share variables):
