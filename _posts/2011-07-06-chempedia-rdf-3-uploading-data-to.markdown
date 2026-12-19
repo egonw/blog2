@@ -2,7 +2,7 @@
 layout: post
 title:  "ChemPedia-RDF #3: Uploading data to Kasabi"
 date:   2011-07-06
-modified_date: 2026-12-06
+modified_date: 2026-12-19
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/chempedia-rdf-3-uploading-data-to.html
 doi: 10.59350/9z9jd-m8b22
 image: /assets/images/kasabiChemPedia.png
@@ -43,7 +43,7 @@ This command uses HTTP POST to send the content of the substances.xml file to
 the given address, using the -H option to set the [mime type](http://en.wikipedia.org/wiki/MIME)
 of the content.
 
-I created the substances.xml with the same script I [as before](http://chem-bla-ics.blogspot.com/2010/12/converting-json-to-rdfxml-with-groovy.html),
+I created the substances.xml with the same script I [as before <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/12/29/converting-json-to-rdfxml-with-groovy.html),
 with the important differences that:
 
 1. the resource URIs must have the domain *data.kasabi.com* and complemented

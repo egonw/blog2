@@ -6,9 +6,10 @@ blogger-link: https://chem-bla-ics.blogspot.com/2011/08/my-talks-around-europe-o
 doi: 10.59350/q4g9a-7vz26
 image: /assets/images/speakingHistory.png
 tags:
+modified_date: 2026-12-19
 ---
 
-I recently discovered [two talks](http://chem-bla-ics.blogspot.com/2011/06/from-archives-chemical-web-and-cdk-in.html)
+I recently discovered [two talks <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2011/06/25/from-archives-chemical-web-and-cdk-in.html)
 I had completely forgotten about, and have now updated [Lanyrd](http://lanyrd.com/)
 with [all my past presentations](http://lanyrd.com/profile/egonwillighagen/sessions/)
 (or at least those I can think of now). I then discovered that the website recognized

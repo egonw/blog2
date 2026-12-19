@@ -5,12 +5,13 @@ date:   2011-07-02
 blogger-link: https://chem-bla-ics.blogspot.com/2011/07/kegg-subscription-model.html
 doi: 10.59350/y504n-tfn14
 tags: bioinfo kegg opendata
+modified_date: 2026-12-19
 ---
 
 [KEGG](http://www.genome.jp/kegg/)'s primary funding ran out, and they decided
 to go for a subscription model, as you likely will have picked up by now. KEGG
 has been used a lot by many, likely largely caused by it being freely available
-before. But, KEGG is not [Open Data](http://chem-bla-ics.blogspot.com/2010/02/open-data-panton-principles.html),
+before. But, KEGG is not [Open Data <i class="fa-solid fa-recycle fa-xs"></i>](https://chem-bla-ics.linkedchemistry.info/2010/02/19/open-data-panton-principles.html),
 and this will slowly be realized by lots of biologists and bioinformaticians
 who [will now have to pay](http://pablomarin-garcia.blogspot.com/2011/05/from-july-2011-kegg-ftp-access-needs.html)
 from 2000 up to 5000 dollar.
