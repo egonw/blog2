@@ -5,7 +5,7 @@ date:   2011-08-09
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/blog-planets-are-like-conferences-aka-r.html
 doi: 10.59350/jrmck-0sr72
 image: /assets/images/rBloggers.png
-tags: blogging publishing rstats
+tags: blogging publishing rstats planet
 ---
 
 Blog planets are websites that aggregate blog feeds around a particular topic
