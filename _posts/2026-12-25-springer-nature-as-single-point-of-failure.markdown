@@ -2,6 +2,7 @@
 layout: post
 title:  "Springer Nature as Single Point of Failure"
 date:   2026-12-25
+modified_date: 2026-12-25
 doi: 10.59350/b2swm-fqm74
 tags: publishing nature doi:10.1038/S41596-024-00993-1 doi:10.1186/S13321-024-00833-0
 image: /assets/images/downForAll.png
@@ -25,7 +26,7 @@ This one is from X but the message was shared on other proprietary, commercial p
 That too is a problem, and I will merely point out these two campaigns:
 
 * [LeaveX](https://leavex.eu/): *An Open Letter to All European Politicians and Leaders to Abandon X/Twitter, written on 06 January 2025*
-* [Plus1](https://folkdata.se/en/plus1/): *Plus1 means that you add at least one free open social media platform to your mix of social media.*
+* [Plus1](https://pluseins.social/en): *Publicly funded institutions should also have a presence on at least one open, public-interest-oriented social network: hence +1.*
 
 Of course, I do not know what happened, but with the website being down for a second day, little communication, I get
 very strong xmas 2019 vibes, when Maastricht University was hacked.
