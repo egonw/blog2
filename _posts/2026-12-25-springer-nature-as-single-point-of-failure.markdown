@@ -5,14 +5,14 @@ date:   2026-12-25
 doi: 10.59350/b2swm-fqm74
 tags: publishing nature doi:10.1038/S41596-024-00993-1 doi:10.1186/S13321-024-00833-0
 image: /assets/images/downForAll.png
-#comments:
-#  host: social.edu.nl
-#  username: egonw
-#  id: ...
+comments:
+  host: social.edu.nl
+  username: egonw
+  id: 117846358373014909
 ---
 
 Springer Nature is down. Not just [nature.com <i class="fa-solid fa-box-archive fa-xs"></i>](https://web.archive.org/web/20261224003216/https://nature.com/)
-but also websites like [link.springer.com/article](https://link.springer.com/article/) for must journals:
+but also websites like [link.springer.com/article](https://link.springer.com/article/) for most journals:
 
 ![](/assets/images/downForAll.png)
 
