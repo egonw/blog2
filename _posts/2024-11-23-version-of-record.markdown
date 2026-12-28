@@ -2,7 +2,7 @@
 layout: post
 title: "Version of record, and what Open Access must learn from Open Science"
 date: 2024-11-23
-modified_data: 2024-11-23 09:54
+modified_date: 2024-11-23 09:54
 tags: publishing openaccess openscience justdoi:10.1371/JOURNAL.PCBI.1007513
 doi: 10.59350/9mb5c-y3a10
 ---

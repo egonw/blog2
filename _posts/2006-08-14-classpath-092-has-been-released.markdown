@@ -2,7 +2,7 @@
 layout: post
 title:  "Classpath 0.92 has been released"
 date:   2006-08-14
-modified-date: 2024-08-09
+modified_date: 2024-08-09
 blogger-link: https://chem-bla-ics.blogspot.com/2006/08/classpath-092-has-been-released.html
 tags: java cdk jchempaint taverna
 doi: 10.59350/z4kfz-xcy58
