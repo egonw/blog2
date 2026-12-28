@@ -77,6 +77,14 @@ layout: base
   </tr>
 {% endif %}
 {% if page.fulltext %}
+  {% if page.fulltext.crisumpdf %}
+  {% assign link_split = page.fulltext.crisumpdf | split:'/' %}
+  {% assign link_title = link_split.last %}
+  <tr>
+    <td>Maastricht University CRIS</td>
+    <td><i class="fa-solid fa-link"></i> <a style="color: #828282" href="{{ page.fulltext.crisumpdf }}">{{ link_title }}</a></td>
+  </tr>
+  {% endif %}
   {% if page.fulltext.europepmc %}
   <tr>
     <td>Europe PMC (HTML/PDF)</td>
