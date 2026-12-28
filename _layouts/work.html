@@ -12,11 +12,6 @@ layout: base
 <div style="float: right; width: 200px"><span class="__dimensions_badge_embed__" data-doi="{{ page.doi }}" data-legend="always" data-style="small_circle"></span></div>
 {% endif %}
 <p class="post-meta">
-{% if page.archivedAt %}
-{% assign link_split = page.archivedAt | split:'/' %}
-{% assign link_title = link_split.last %}
-<i class="fa-solid fa-link"></i> <a style="color: #828282" href="{{ page.archivedAt }}">{{ link_title }}</a> <br />
-{% endif %}
 <i class="fa-solid fa-file"></i> <a style="color: #828282" href="https://bioregistry.io/{{ page.tag }}">{{ page.tag }}</a>
 </p>
 <p class="post-meta">
@@ -50,6 +45,52 @@ layout: base
 {% endfor %}
 </ul>
 </div>
+</p>
+
+<p class="post">
+<h2>Where to get it</h2>
+<table>
+{% if page.preprint %}
+  <tr>
+    <td>Preprint</td>
+    <td><i class="fa-solid fa-file"></i> <a style="color: #828282" href="/work/{{ page.preprint }}">{{ page.preprint }}</a></td>
+  </tr>
+{% endif %}
+{% if page.doi %}
+  <tr>
+    <td>DOI Resolver</td>
+    <td><i class="fa-solid fa-file"></i> <a style="color: #828282" href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a></td>
+  </tr>
+{% endif %}
+{% if page.print %}
+  <tr>
+    <td>Print</td>
+    <td><i class="fa-solid fa-file"></i> <a style="color: #828282" href="/work/{{ page.print }}">{{ page.print }}</a></td>
+  </tr>
+{% endif %}
+{% if page.archivedAt %}
+{% assign link_split = page.archivedAt | split:'/' %}
+{% assign link_title = link_split.last %}
+  <tr>
+    <td>Internet Archive</td>
+    <td><i class="fa-solid fa-link"></i> <a style="color: #828282" href="{{ page.archivedAt }}">{{ link_title }}</a></td>
+  </tr>
+{% endif %}
+{% if page.fulltext %}
+  {% if page.fulltext.europepmc %}
+  <tr>
+    <td>Europe PMC (HTML/PDF)</td>
+    <td><i class="fa-solid fa-link"></i> <a style="color: #828282" href="https://europepmc.org/article/MED/{{ page.fulltext.europepmc }}#free-full-text">{{ page.fulltext.europepmc }}</a></td>
+  </tr>
+  {% endif %}
+  {% if page.fulltext.pmc %}
+  <tr>
+    <td>PubMed Central (HTML/PDF)</td>
+    <td><i class="fa-solid fa-link"></i> <a style="color: #828282" href="https://pmc.ncbi.nlm.nih.gov/articles/{{ page.fulltext.pmc }}">{{ page.fulltext.pmc }}</a></td>
+  </tr>
+  {% endif %}
+{% endif %}
+</table>
 </p>
 
 <script type="application/ld+json">
