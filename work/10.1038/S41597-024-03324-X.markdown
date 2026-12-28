@@ -4,4 +4,8 @@ title: "Work: FAIR assessment of nanosafety data reusability with community stan
 type: ScholarlyArticle
 tag: doi:10.1038/S41597-024-03324-X
 doi: 10.1038/S41597-024-03324-X
+preprint: 10.26434/CHEMRXIV-2022-L8VK8-V2
+fulltext:
+  europepmc: 38755173
+  pmc: PMC11099147
 ---
