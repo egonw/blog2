@@ -4,4 +4,7 @@ title: "Work: From papers to RDF-based integration of physicochemical data and a
 type: ScholarlyArticle
 tag: doi:10.1186/S13321-024-00833-0
 doi: 10.1186/S13321-024-00833-0
+fulltext:
+  europepmc: 38693555
+  pmc: PMC11064368
 ---

@@ -4,4 +4,6 @@ title: "Work: A template wizard for the cocreation of machine-readable data-repo
 type: ScholarlyArticle
 tag: doi:10.1038/S41596-024-00993-1
 doi: 10.1038/S41596-024-00993-1
+fulltext:
+  crisumpdf: https://cris.maastrichtuniversity.nl/files/204590921/Willighagen-2024-a-template-wizard-for-the-cocreation.pdf
 ---

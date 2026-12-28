@@ -4,4 +4,6 @@ title: "Work: Artificial intelligence for natural product drug discovery"
 type: ScholarlyArticle
 tag: doi:10.1038/S41573-023-00774-7
 doi: 10.1038/S41573-023-00774-7
+fulltext:
+  crisumpdf: https://cris.maastrichtuniversity.nl/files/185397342/Willighagen-2023-Artificial-intelligence-for-natural-product.pdf
 ---
