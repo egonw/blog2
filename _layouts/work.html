@@ -105,10 +105,11 @@ layout: base
 {
   "@context": "https://schema.org",
   "@type": "{% if page.type %}{{ page.type }}{% else %}CreativeWork{% endif %}",
-  "@id": "https://doi.org/{{ page.tag }}",
-  "url": "{{ page.url | prepend: site.url }}",
-  "name": "{{ page.title | replace: '"', '\"' }}",
+  "@id": "https://doi.org/{{ page.doi }}",
+  "identifier": { "@type": "PropertyValue", "propertyID": "doi", "value":"{{ page.doi }}" },
   {% if page.archivedAt %}"archivedAt": "{{ page.archivedAt }}",{% endif %}
-  "identifier" : "{{ page.tag }}"
+  {% if page.fulltext.crisumpdf %}"encoding": { "@type": "MediaObject", "contentUrl": "{{ page.fulltext.crisumpdf }}", "encodingFormat": "application/pdf" },{% endif %}
+  "name": "{{ page.title | replace: '"', '\"' }}",
+  "url": "{{ page.url | prepend: site.url }}"
 }
 </script>
