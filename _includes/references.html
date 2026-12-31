@@ -34,7 +34,7 @@
       {%- if include.prepend == "icon" -%}
         <i class="fa-solid fa-file fa-xs"></i>&nbsp;
       {%- elsif include.prepend == "work" -%}
-        <i class="fa-solid fa-file fa-xs"></i><a href="{{ doi | upcase | prepend: '/work/' | relative_url }}"><code class="highligher-rouge"><nobr>{{ doi }}</nobr></code></a>&nbsp;
+        <i class="fa-solid fa-file fa-xs"></i><a href="{{ doi | upcase | prepend: '/work/' | append: '/' | relative_url }}"><code class="highligher-rouge"><nobr>{{ doi }}</nobr></code></a>&nbsp;
       {%- endif -%}
       {{ parts[0] }}{% for intent in intents %} <b>[cito:{{ intent }}]</b>{% endfor %} <a href="https://doi.org/{{ doi }}">CrossRef</a> <a href="https://qlever.scholia.wiki/doi/{{ doi }}">Scholia</a></div>
   {%- endfor %}

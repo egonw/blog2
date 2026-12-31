@@ -23,7 +23,7 @@
   {%- for entry in ranked limit: cloud_size -%}
     {%- assign parts = entry | split: "|" -%}
     {%- assign size = parts[2] | times: 150 | divided_by: max_count | plus: 90 %}
-    <a href="{{ '/tag/' | append: parts[1] | relative_url }}" data-count="{{ parts[2] }}" title="{{ parts[1] }}: {{ parts[2] }} post(s)" style="font-size: {{ size }}%">{{ parts[1] }}</a>
+    <a href="{{ '/tag/' | append: parts[1] | append: '/' | relative_url }}" data-count="{{ parts[2] }}" title="{{ parts[1] }}: {{ parts[2] }} post(s)" style="font-size: {{ size }}%">{{ parts[1] }}</a>
   {%- endfor %}
   </p>
 </div>
@@ -38,7 +38,7 @@
 <h3>More tags</h3>
 <p class="tag-list">
   {%- for tag_name in others %}
-  <a href="{{ '/tag/' | append: tag_name | relative_url }}">{{ tag_name }}</a>
+  <a href="{{ '/tag/' | append: tag_name | append: '/' | relative_url }}">{{ tag_name }}</a>
   {%- endfor %}
 </p>
 {%- endif %}

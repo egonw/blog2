@@ -76,7 +76,7 @@ layout: base
             {% endif %}
           {% endif %}
           {% if type != "skip" %}
-          <nobr><i class="fa-solid fa-{{ icon }}"></i>&nbsp;<a href="{{ type | append:'/' | append: tag_name | relative_url }}"><code class="highligher-rouge">{{ tag_name }}</nobr></code></a>&nbsp;
+          <nobr><i class="fa-solid fa-{{ icon }}"></i>&nbsp;<a href="{{ type | append:'/' | append: tag_name | append:'/' | relative_url }}"><code class="highligher-rouge">{{ tag_name }}</nobr></code></a>&nbsp;
           {% endif %}
         {% endfor %}
         </span>
