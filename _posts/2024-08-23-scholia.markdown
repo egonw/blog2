@@ -2,7 +2,7 @@
 layout: post
 title:  "Scholia configurability"
 date:   2024-08-23
-modified_date: 2024-10-07
+modified_date: 2026-12-31
 tags: scholia doi:10.1007/978-3-319-70407-4_36 wikidata sparql
 doi: 10.59350/epanj-4t315
 ---
@@ -45,7 +45,7 @@ covers half of each endpoint, that's a lot of network traffic.
 
 An immediate use case of the configuration is therefore running Scholia against the current three
 endpoints: the current official endpoint, and the two split endpoints under development. With
-[a recent patch](https://github.com/WDscholia/scholia/pull/2515) [Finn](@fnielsen@expressional.social)
+[a recent patch](https://github.com/WDscholia/scholia/pull/2515) [Finn](https://expressional.social/@fnielsen)
 and I worked on, this configuration looks like this (and saved as `scholia.ini`:
 
 ```

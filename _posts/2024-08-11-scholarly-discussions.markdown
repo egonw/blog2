@@ -2,7 +2,7 @@
 layout: post
 title:  "Scholarly discussions through the eyes of CiTO (and Wikidata)"
 date:   2024-08-11
-modified_date: 2026-06-27
+modified_date: 2026-12-31
 doi: 10.59350/y9chc-zb166
 tags: cito wikidata justdoi:10.1016/S0140-6736(02)96038-1 justdoi:10.1016/S0140-6736(02)96066-6 justdoi:10.1016/S0140-6736(02)83966-6
   doi:10.1007/978-3-319-70407-4_36
@@ -10,7 +10,7 @@ image: /assets/images/clannyNetwork.png
 ---
 
 Diabetes was already discussed in literature back in 1838-1839 (doi:[10.1016/S0140-6736(02)96038-1](https://doi.org/10.1016/S0140-6736(02)96038-1),
-doi:[10.1016/S0140-6736(02)96066-6](10.1016/S0140-6736(02)96066-6), and doi:[10.1016/S0140-6736(02)83966-6](https://doi.org/10.1016/S0140-6736(02)83966-6)).
+doi:[10.1016/S0140-6736(02)96066-6](https://doi.org/10.1016/S0140-6736(02)96066-6), and doi:[10.1016/S0140-6736(02)83966-6](https://doi.org/10.1016/S0140-6736(02)83966-6)).
 These three papers show a short discussion. Papers were a lot shorter back in the days, and the discussion actually shows why papers are longer now
 (tho I am not sure they really got sufficiently more reproducible, but that's another discussion).
 
