@@ -8,4 +8,5 @@ preprint: 10.26434/CHEMRXIV-2022-L8VK8-V2
 fulltext:
   europepmc: 38755173
   pmc: PMC11099147
+permalink: /work/10.1038/S41597-024-03324-X/
 ---

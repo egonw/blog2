@@ -4,4 +4,5 @@ title: "Work: Promoting co-creation and flexibility in transdisciplinary researc
 type: ScholarlyArticle
 tag: doi:10.1016/J.NAMJNL.2026.100154
 doi: doi:10.1016/J.NAMJNL.2026.100154
+permalink: /work/10.1016/J.NAMJNL.2026.100154/
 ---

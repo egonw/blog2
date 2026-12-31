@@ -4,4 +4,5 @@ title: "Work: A data reusability assessment in the nanosafety domain based on th
 type: ScholarlyArticle
 tag: doi:10.1016/J.IMPACT.2023.100475
 doi: 10.1016/J.IMPACT.2023.100475
+permalink: /work/10.1016/J.IMPACT.2023.100475/
 ---

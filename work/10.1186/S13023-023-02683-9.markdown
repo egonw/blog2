@@ -4,4 +4,5 @@ title: "Work: Extending inherited metabolic disorder diagnostics with biomarker 
 type: ScholarlyArticle
 tag: doi:10.1186/S13023-023-02683-9
 doi: 10.1186/S13023-023-02683-9
+permalink: /work/10.1186/S13023-023-02683-9/
 ---

@@ -4,4 +4,5 @@ title: "Work: Supervised Self-Organizing Maps in Crystal Property and Structure 
 type: ScholarlyArticle
 tag: doi:10.1021/CG060872Y
 doi: 10.1021/CG060872Y
+permalink: /work/10.1021/CG060872Y/
 ---

@@ -4,4 +4,5 @@ title: "Work: The FAIR Cookbook - the essential resource for and by FAIR doers"
 type: ScholarlyArticle
 tag: doi:10.1038/S41597-023-02166-3
 doi: 10.1038/S41597-023-02166-3
+permalink: /work/10.1038/S41597-023-02166-3/
 ---

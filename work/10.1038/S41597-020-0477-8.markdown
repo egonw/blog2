@@ -4,4 +4,5 @@ title: "Work: COVID-19 Disease Map, building a computational repository of SARS-
 type: ScholarlyArticle
 tag: doi:10.1038/S41597-020-0477-8
 doi: 10.1038/S41597-020-0477-8
+permalink: /work/10.1038/S41597-020-0477-8/
 ---

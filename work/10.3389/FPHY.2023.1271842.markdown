@@ -4,4 +4,5 @@ title: "Work: Harmonising knowledge for safer materials via the â€œNanoCommonsâ€
 type: ScholarlyArticle
 tag: doi:10.3389/FPHY.2023.1271842
 doi: 10.3389/FPHY.2023.1271842
+permalink: /work/10.3389/FPHY.2023.1271842/
 ---

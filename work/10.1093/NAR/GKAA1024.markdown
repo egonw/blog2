@@ -4,4 +4,5 @@ title: "Work: WikiPathways: connecting communities"
 type: ScholarlyArticle
 tag: doi:10.1093/NAR/GKAA1024
 doi: 10.1093/NAR/GKAA1024
+permalink: /work/10.1093/NAR/GKAA1024/
 ---

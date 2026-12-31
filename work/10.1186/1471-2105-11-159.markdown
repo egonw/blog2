@@ -4,4 +4,5 @@ title: "Work: CDK-Taverna: an open workflow environment for cheminformatics"
 type: ScholarlyArticle
 tag: doi:10.1186/1471-2105-11-159
 doi: 10.1186/1471-2105-11-159
+permalink: /work/10.1186/1471-2105-11-159/
 ---

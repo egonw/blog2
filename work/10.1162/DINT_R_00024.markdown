@@ -4,4 +4,5 @@ title: "Work: FAIR Principles: Interpretations and Implementation Considerations
 type: ScholarlyArticle
 tag: doi:10.1162/DINT_R_00024
 doi: 10.1162/DINT_R_00024
+permalink: /work/10.1162/DINT_R_00024/
 ---

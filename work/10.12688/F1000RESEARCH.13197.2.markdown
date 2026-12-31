@@ -4,4 +4,5 @@ title: "Work: Explicit interaction information from WikiPathways in RDF facilita
 type: ScholarlyArticle
 tag: doi:10.12688/F1000RESEARCH.13197.2
 doi: 10.12688/F1000RESEARCH.13197.2
+permalink: /work/10.12688/F1000RESEARCH.13197.2/
 ---

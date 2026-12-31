@@ -4,4 +4,5 @@ title: "Work: Building expertise on FAIR through evolving Bring Your Own Data (B
 type: ScholarlyArticle
 tag: doi:10.1162/DINT_A_00236
 doi: 10.1162/DINT_A_00236
+permalink: /work/10.1162/DINT_A_00236/
 ---

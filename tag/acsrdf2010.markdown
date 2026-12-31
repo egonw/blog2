@@ -2,6 +2,7 @@
 layout: tagpage
 title: "Tag: Semantic Chemistry with the Resource Description Framework"
 tag: acsrdf2010
+permalink: /tag/acsrdf2010/
 ---
 
 The *Semantic Chemistry with the Resource Description Framework* was a symposium about RDF

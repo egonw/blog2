@@ -4,4 +4,5 @@ title: "Work: XMPP for cloud computing in bioinformatics supporting discovery an
 type: ScholarlyArticle
 tag: doi:10.1186/1471-2105-10-279
 doi: 10.1186/1471-2105-10-279
+permalink: /work/10.1186/1471-2105-10-279/
 ---

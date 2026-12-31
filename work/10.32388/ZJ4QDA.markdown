@@ -4,4 +4,5 @@ title: 'Work: Review of: "Measuring researchers’ success more fairly: going be
 type: Review
 tag: doi:10.32388/ZJ4QDA
 doi: 10.32388/ZJ4QDA
+permalink: /work/10.32388/ZJ4QDA/
 ---

@@ -2,6 +2,7 @@
 layout: tagpage
 title: "Tag: Curation"
 tag: curation
+permalink: /tag/curation/
 ---
 
 Wikipedia [writes](https://en.wikipedia.org/wiki/Content_curation): "Content curation is the process of gathering information

@@ -4,4 +4,5 @@ title: "Work: Nanopublications: A Growing Resource of Provenance-Centric Scienti
 type: ScholarlyArticle
 tag: doi:10.1109/ESCIENCE.2018.00024
 doi: 10.1109/ESCIENCE.2018.00024
+permalink: /work/10.1109/ESCIENCE.2018.00024/
 ---

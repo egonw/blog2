@@ -4,4 +4,5 @@ title: "Work: The ChEMBL database as linked open data"
 type: ScholarlyArticle
 tag: doi:10.1186/1758-2946-5-23
 doi: 10.1186/1758-2946-5-23
+permalink: /work/10.1186/1758-2946-5-23/
 ---

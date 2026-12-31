@@ -6,4 +6,5 @@ tag: doi:10.1038/S41596-024-00993-1
 doi: 10.1038/S41596-024-00993-1
 fulltext:
   crisumpdf: https://cris.maastrichtuniversity.nl/files/204590921/Willighagen-2024-a-template-wizard-for-the-cocreation.pdf
+permalink: /work/10.1038/S41596-024-00993-1/
 ---

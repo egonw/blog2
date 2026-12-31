@@ -6,4 +6,5 @@ tag: doi:10.1038/S41592-022-01710-0
 doi: 10.1038/S41592-022-01710-0 
 fulltext:
   crisumpdf: https://cris.maastrichtuniversity.nl/files/117232180/Willighagen_2022_Guiding_the_choice_of_informatics.pdf
+permalink: /work/10.1038/S41592-022-01710-0/
 ---

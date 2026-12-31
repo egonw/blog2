@@ -4,4 +4,5 @@ title: "Work: Chemical markup, XML, and the World Wide Web. 5. Applications of c
 type: ScholarlyArticle
 tag: doi:10.1021/CI034244P
 doi: 10.1021/CI034244P
+permalink: /work/10.1021/CI034244P/
 ---

@@ -2,6 +2,7 @@
 layout: tagpage
 title: "Tag: NPO 3FM Serious Request 2024"
 tag: sr24
+permalink: /tag/sr24/
 ---
 
 Fundraising even by NPO 3FM.

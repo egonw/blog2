@@ -4,4 +4,5 @@ title: "Work: Discovering life's directed metabolic (sub)paths to interpret huma
 type: CreativeWork
 tag: doi:10.1039/D3DD00069A
 doi: 10.1039/D3DD00069A
+permalink: /work/10.1039/D3DD00069A/
 ---

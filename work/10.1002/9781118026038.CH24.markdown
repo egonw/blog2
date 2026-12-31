@@ -4,4 +4,5 @@ title: "Work: Collaborative Cheminformatics Applications"
 type: Chapter
 tag: doi:10.1002/9781118026038.CH24
 doi: doi:10.1002/9781118026038.CH24
+permalink: /work/10.1002/9781118026038.CH24/
 ---

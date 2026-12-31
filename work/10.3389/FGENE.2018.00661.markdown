@@ -4,4 +4,5 @@ title: "Work: Introducing WikiPathways as a Data-Source to Support Adverse Outco
 type: ScholarlyArticle
 tag: doi:10.3389/FGENE.2018.00661
 doi: 10.3389/FGENE.2018.00661
+permalink: /work/10.3389/FGENE.2018.00661/
 ---

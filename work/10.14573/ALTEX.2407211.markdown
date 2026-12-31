@@ -4,4 +4,5 @@ title: "Work: The Virtual Human Platform for Safety Assessment (VHP4Safety) proj
 type: ScholarlyArticle
 tag: doi:10.14573/ALTEX.2407211
 doi: 10.14573/ALTEX.2407211
+permalink: /work/10.14573/ALTEX.2407211/
 ---

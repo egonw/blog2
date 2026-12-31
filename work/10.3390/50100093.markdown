@@ -4,4 +4,5 @@ title: "Work: JChemPaint - Using the Collaborative Forces of the Internet to Dev
 type: ScholarlyArticle
 tag: doi:10.3390/50100093
 doi: 10.3390/50100093
+permalink: /work/10.3390/50100093/
 ---

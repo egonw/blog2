@@ -2,6 +2,7 @@
 layout: tagpage
 title: "Tag: Bio2RDF"
 tag: bio2rdf
+permalink: /tag/bio2rdf/
 ---
 
 Wikipedia [writes](https://en.wikipedia.org/wiki/Bio2RDF) that

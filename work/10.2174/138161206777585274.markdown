@@ -4,6 +4,7 @@ title: "Work: Recent Developments of the Chemistry Development Kit (CDK) - An Op
 type: ScholarlyArticle
 tag: doi:10.2174/138161206777585274
 doi: 10.2174/138161206777585274
+permalink: /work/10.2174/138161206777585274/
 ---
 
 A free, open version of this article can be found at [https://cdk.github.io/cdk-paper-2/](https://cdk.github.io/cdk-paper-2/).
